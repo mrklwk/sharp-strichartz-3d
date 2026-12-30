@@ -1,0 +1,69 @@
+module
+
+public import Strichartz.Finite31AnalyticDegreeCache
+import all Strichartz.Finite31AnalyticDegreeCache
+public import Strichartz.Finite31AnalyticCache069
+import all Strichartz.Finite31AnalyticCache069
+public import Strichartz.Finite30DegreeRow10
+import all Strichartz.Finite30DegreeRow10
+
+import all Init.Data.Nat.Fold
+import all Init.Data.Rat.Basic
+
+set_option backward.isDefEq.respectTransparency false
+
+@[expose] public section
+
+namespace Strichartz.Med.Finite31.Row10N069
+open Free.Stability.Hermite Finite30
+set_option maxRecDepth 10000
+set_option maxHeartbeats 0
+theorem check_42_27 : cachedDegreeCheck (row 10) DegreeRow10.L DegreeRow10.H 42 27 Cache069.coefficients Cache069.words=true := by decide +kernel
+theorem rect_42_27 : (row 10).Rect 42 27 :=
+  rect_of_cachedDegree (row 10) (checked 10 (by decide))
+    DegreeRow10.L DegreeRow10.H DegreeRow10.lowers 42 27
+    (by decide) (by decide) (by decide) Cache069.coefficients Cache069.words
+    Cache069.coefficients_checked Cache069.words_checked check_42_27
+theorem check_41_28 : cachedDegreeCheck (row 10) DegreeRow10.L DegreeRow10.H 41 28 Cache069.coefficients Cache069.words=true := by decide +kernel
+theorem rect_41_28 : (row 10).Rect 41 28 :=
+  rect_of_cachedDegree (row 10) (checked 10 (by decide))
+    DegreeRow10.L DegreeRow10.H DegreeRow10.lowers 41 28
+    (by decide) (by decide) (by decide) Cache069.coefficients Cache069.words
+    Cache069.coefficients_checked Cache069.words_checked check_41_28
+theorem check_40_29 : cachedDegreeCheck (row 10) DegreeRow10.L DegreeRow10.H 40 29 Cache069.coefficients Cache069.words=true := by decide +kernel
+theorem rect_40_29 : (row 10).Rect 40 29 :=
+  rect_of_cachedDegree (row 10) (checked 10 (by decide))
+    DegreeRow10.L DegreeRow10.H DegreeRow10.lowers 40 29
+    (by decide) (by decide) (by decide) Cache069.coefficients Cache069.words
+    Cache069.coefficients_checked Cache069.words_checked check_40_29
+theorem check_39_30 : cachedDegreeCheck (row 10) DegreeRow10.L DegreeRow10.H 39 30 Cache069.coefficients Cache069.words=true := by decide +kernel
+theorem rect_39_30 : (row 10).Rect 39 30 :=
+  rect_of_cachedDegree (row 10) (checked 10 (by decide))
+    DegreeRow10.L DegreeRow10.H DegreeRow10.lowers 39 30
+    (by decide) (by decide) (by decide) Cache069.coefficients Cache069.words
+    Cache069.coefficients_checked Cache069.words_checked check_39_30
+theorem check_38_31 : cachedDegreeCheck (row 10) DegreeRow10.L DegreeRow10.H 38 31 Cache069.coefficients Cache069.words=true := by decide +kernel
+theorem rect_38_31 : (row 10).Rect 38 31 :=
+  rect_of_cachedDegree (row 10) (checked 10 (by decide))
+    DegreeRow10.L DegreeRow10.H DegreeRow10.lowers 38 31
+    (by decide) (by decide) (by decide) Cache069.coefficients Cache069.words
+    Cache069.coefficients_checked Cache069.words_checked check_38_31
+theorem check_37_32 : cachedDegreeCheck (row 10) DegreeRow10.L DegreeRow10.H 37 32 Cache069.coefficients Cache069.words=true := by decide +kernel
+theorem rect_37_32 : (row 10).Rect 37 32 :=
+  rect_of_cachedDegree (row 10) (checked 10 (by decide))
+    DegreeRow10.L DegreeRow10.H DegreeRow10.lowers 37 32
+    (by decide) (by decide) (by decide) Cache069.coefficients Cache069.words
+    Cache069.coefficients_checked Cache069.words_checked check_37_32
+theorem check_36_33 : cachedDegreeCheck (row 10) DegreeRow10.L DegreeRow10.H 36 33 Cache069.coefficients Cache069.words=true := by decide +kernel
+theorem rect_36_33 : (row 10).Rect 36 33 :=
+  rect_of_cachedDegree (row 10) (checked 10 (by decide))
+    DegreeRow10.L DegreeRow10.H DegreeRow10.lowers 36 33
+    (by decide) (by decide) (by decide) Cache069.coefficients Cache069.words
+    Cache069.coefficients_checked Cache069.words_checked check_36_33
+theorem check_35_34 : cachedDegreeCheck (row 10) DegreeRow10.L DegreeRow10.H 35 34 Cache069.coefficients Cache069.words=true := by decide +kernel
+theorem rect_35_34 : (row 10).Rect 35 34 :=
+  rect_of_cachedDegree (row 10) (checked 10 (by decide))
+    DegreeRow10.L DegreeRow10.H DegreeRow10.lowers 35 34
+    (by decide) (by decide) (by decide) Cache069.coefficients Cache069.words
+    Cache069.coefficients_checked Cache069.words_checked check_35_34
+end Strichartz.Med.Finite31.Row10N069

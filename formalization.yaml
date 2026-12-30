@@ -1,0 +1,104 @@
+version: v0.4
+project:
+  name: The sharp Schrödinger Strichartz inequality in three dimensions
+  description: We establish the sharp Strichartz inequality for the free Schrödinger evolution on $\mathbb{R}^{3}$.
+    The optimal constant from $L^{2}(\mathbb{R}^{3})$ to $L^{10/3}(\mathbb{R}\times\mathbb{R}^{3})$ is
+    $\left[\frac{1}{2}\left(\frac{3}{5}\right)^{3/2}\right]^{3/10}$, and a Gaussian attains equality.
+    The proof combines analytic reductions with finite certificates checked by exact arithmetic in Lean.
+  authors:
+  - Mark Lewko
+  license: Apache-2.0
+  responsible_maintainers:
+  - Mark Lewko
+classification:
+  arxiv:
+  - math.CA
+  - math.AP
+  msc2020: []
+sources:
+- title: The sharp Schrödinger Strichartz inequality in three dimensions
+  authors:
+  - Mark Lewko
+  type: original-proof
+  relationship: other
+  note: Original proof developed in conversations with OpenAI ChatGPT; the substantive Lean development
+    is included in this repository.
+  author_endorsement: participated
+- title: Maximizers for the Strichartz inequality
+  authors:
+  - Damiano Foschi
+  id: https://arxiv.org/abs/math/0404011v3
+  type: paper
+  relationship: background
+  author_endorsement: not-contacted
+- title: Orthogonal Polynomials and Sharp Estimates for the Schrödinger Equation
+  authors:
+  - Felipe Gonçalves
+  id: https://arxiv.org/abs/1702.08510v2
+  type: paper
+  relationship: background
+  author_endorsement: not-contacted
+- title: A Sharpened Strichartz Inequality For Radial Functions
+  authors:
+  - Felipe Gonçalves
+  id: https://arxiv.org/abs/1709.08100v2
+  type: paper
+  relationship: background
+  author_endorsement: not-contacted
+- title: Strichartz Estimates with Broken Symmetries
+  authors:
+  - Felipe Gonçalves
+  - Don Zagier
+  id: https://arxiv.org/abs/2011.02187v2
+  type: paper
+  relationship: background
+  author_endorsement: not-contacted
+status:
+  scope: The sharp L² to spacetime L^(10/3) estimate for the free Schrödinger evolution on ℝ³, existence
+    of measurable representatives, and equality for the specified unit Gaussian. There is no restriction on the
+    input beyond membership in L². The theorem does not classify extremizers or address other dimensions.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models: [GPT-6]
+    framework: OpenAI ChatGPT and Codex
+    tool_setup: AI-assisted mathematical development, exact certificate generation, Lean proof construction
+      and debugging, statement comparison, and axiom audits.
+    cost:
+      wall_time: not tracked across conversations
+      spend_usd: not tracked
+      hardware: multiple local and cloud development environments
+    prompting_notes: The user requested the sharp three-dimensional theorem, simpler analytic reductions,
+      a complete Lean proof, and preparation for Palomar.
+  spend_usd: not tracked
+  notes: Mark Lewko directed the work. AI systems contributed substantially to the proof and its formalization.
+    The model list covers the final port and release preparation. Exact model versions and aggregate costs
+    for earlier sessions are unknown. This development continues an earlier private Lean 4.29.0 version
+    of the same project. No claim of priority is made.
+fidelity:
+  divergences: Original result; the formal statement fixes the Fourier multiplier exp(-4π²it|ξ|²) and
+    includes the explicit Gaussian. Related papers are recorded as background.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: The Lean 4.37.1 source build passed incrementally. The challenge and solution definitions and
+    theorem statements were compared directly. Lean reported only propext, Classical.choice, and Quot.sound
+    for the solution. The only intentional proof placeholder is in the independent challenge. This work has
+    not had an independent human review of the full proof.
+alignment:
+  namespace: PalomarStrichartz
+  statements:
+  - source: Sharp three-dimensional estimate and explicit Gaussian attainment
+    lean: PalomarStrichartz.sharp_three_dimensional
+    module: Solution
+    status: proved in Lean 4.37.1
+    note: The Challenge repeats concrete mathematical definitions and leaves only the proof of the main
+      theorem unspecified.
+acknowledgements: The results were obtained in extensive discussions with OpenAI ChatGPT. Lean and Mathlib
+  provide the formal foundation.

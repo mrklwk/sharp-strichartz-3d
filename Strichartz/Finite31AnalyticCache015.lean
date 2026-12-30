@@ -1,0 +1,36 @@
+module
+
+public import Strichartz.Finite31AnalyticBinCache
+import all Strichartz.Finite31AnalyticBinCache
+
+import all Init.Data.Nat.Fold
+import all Init.Data.Rat.Basic
+
+set_option backward.isDefEq.respectTransparency false
+
+@[expose] public section
+
+namespace Strichartz.Med.Finite31.Cache015
+set_option maxRecDepth 10000
+set_option maxHeartbeats 0
+def coefficients : List ℕ := [0x1,0xf,0x69,0x1c7,0x555,0xbbb,0x138d,0x1923,0x1923,0x138d,0xbbb,0x555,0x1c7,0x69,0xf,0x1]
+def words : List ℤ := [
+  0x4000a003d00d281c742aaa2eed271a99234c91a4e351776855540e3a01a5001e8001,
+  0x3fff9ffccff667eef3ec19f05cf82e7e5340d6a0fa507d2827d4088a0135001a8001,
+  0x4000a002d006a808f406ea023cfee27e533f299fdc5011e80dd4047a00d500168001,
+  0x3fff9ffdcffbe7fc73ff5a018d017680633fce9fd14ff3a8015401ca008500128001,
+  0x4000a001d002280073fea9feccffea806340319ffd4ff667fd54003a0045000e8001,
+  0x3fff9ffecfff6800f40119fffcff7e7fd34016a010500027fdd3ff8a0015000a8001,
+  0x4000a000cfffa7fef3ffea009d00327fd33fe9a0065004e7ffd3ff79fff500068001,
+  0x3fff9fffd000e80073ff59ffad004680233fee9ff75002a80153ffc9ffe500028001,
+  0x40009fffcfff28007400a9ffacffba802340119ff74ffd6801540039ffe4fffe8001,
+  0x3fffa000d00067fef4001a009cffce7fd34016a0064ffb27ffd40089fff4fffa8001,
+  0x40009ffed000a800f3fee9fffd00827fd33fe9a0104fffe7fdd4007a0014fff68001,
+  0x3fffa001cffde800740159fecd001680633fce9ffd5009a7fd53ffca0044fff28001,
+  0x40009ffdd00427fc7400aa018cfe8a806340319fd1500c680153fe3a0084ffee8001,
+  0x3fffa002cff96808f3f91a023d011e7e5340d69fdc4fee280dd3fb8a00d4ffea8001,
+  0x40009ffcd009a7eef413e9f05d07d27e533f29a0fa4f82e827d3f77a0134ffe68001,
+  0x3fffa003cff2e81c73d55a2eecd8e69923336ea4e34e88a85553f1ca01a4ffe28001]
+theorem coefficients_checked : chooseTableCheck 15 coefficients=true := by decide +kernel
+theorem words_checked : wordTableCheck 15 words=true := by decide +kernel
+end Strichartz.Med.Finite31.Cache015

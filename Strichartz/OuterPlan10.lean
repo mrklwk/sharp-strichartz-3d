@@ -1,0 +1,73 @@
+module
+
+public import Strichartz.OuterChecks
+import all Strichartz.OuterChecks
+
+import all Init.Data.Nat.Fold
+import all Init.Data.Rat.Basic
+
+set_option backward.isDefEq.respectTransparency false
+
+@[expose] public section
+
+namespace Strichartz.Free.Stability.Hermite.Outer
+set_option maxHeartbeats 50000000
+
+def plan10 : Plan where
+  low := ⟨1941176469, 376257692064579⟩
+  high := ⟨2030303029, 412431001122443⟩
+  base := 4055
+  prices := [0, 0, 1529, 8218]
+  majorants := [
+    0x0,
+    0x0,
+    0x5f905f9,
+    0x29500341,
+    0x210605c002ad,
+    0xb7304660281,
+    0xb8f07d7034602bc,
+    0xfaa0534030302bc,
+    0xff008bc03c702c602bc,
+    0xb6a06a1036702bc02bc,
+    0xbd00942045802f802bc02bc,
+    0xfaa05eb035c02be02bc02bc,
+    0x107909a60446030402bc02bc02bc,
+    0xd0e062a038402d202bc02bc02bc,
+    0xd7109c3046e031f02bc02bc02bc02bc,
+    0xd13064503a302e502bc02bc02bc02bc,
+    0xd9c0933048f033702c102bc02bc02bc02bc,
+    0xbb2064d03be02f702bc02bc02bc02bc02bc,
+    0xbfc08e304a6034c02ce02bc02bc02bc02bc02bc,
+    0xb06063a03d4030702bc02bc02bc02bc02bc02bc,
+    0xb57085a04b3035e02da02bc02bc02bc02bc02bc02bc,
+    0x9fe061f03e4031502bd02bc02bc02bc02bc02bc02bc,
+    0xa2f07eb04b9036d02e602bc02bc02bc02bc02bc02bc02bc,
+    0x93e05fa03f1032202c602bc02bc02bc02bc02bc02bc02bc,
+    0x966077204b8037a02f102bc02bc02bc02bc02bc02bc02bc02bc,
+    0x87c05d203fa032e02cf02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x894070904b3038502fa02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x7dc05a80400033802d702bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x7eb06a604aa038d030302be02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x74c057e0403034102de02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x7540650049e0394030b02c402bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x6d305570404034802e602bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x6d6060404910399031302ca02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x66c05310402034f02ec02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x66c05c20483039d031902d002bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x615050f0400035402f202bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x6140588047503a0031f02d502bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x5cb04ef03fd035902f802bf02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x5c90555046703a1032402da02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x58c04d203f8035d02fd02c402bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x58a0529045903a2032902df02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x55704b703f30360030102c802bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x5540502044b03a2032d02e302bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x529049f03ee0362030502cc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x52604e0043e03a1033002e702bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x501048903e80364030902cf02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x4ff04c1043203a0033302eb02bd02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc,
+    0x4de047403e20365030d02d302bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc02bc]
+
+theorem verified10 : verify (row 10) plan10 = true := by decide +kernel
+
+end Strichartz.Free.Stability.Hermite.Outer

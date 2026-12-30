@@ -1,0 +1,1822 @@
+module
+
+public import Strichartz.GaussianSchurPoint000
+import all Strichartz.GaussianSchurPoint000
+public import Strichartz.GaussianSchurPoint001
+import all Strichartz.GaussianSchurPoint001
+public import Strichartz.GaussianSchurPoint002
+import all Strichartz.GaussianSchurPoint002
+public import Strichartz.GaussianSchurPoint003
+import all Strichartz.GaussianSchurPoint003
+public import Strichartz.GaussianSchurPoint004
+import all Strichartz.GaussianSchurPoint004
+public import Strichartz.GaussianSchurPoint005
+import all Strichartz.GaussianSchurPoint005
+public import Strichartz.GaussianSchurPoint006
+import all Strichartz.GaussianSchurPoint006
+public import Strichartz.GaussianSchurPoint007
+import all Strichartz.GaussianSchurPoint007
+public import Strichartz.GaussianSchurPoint008
+import all Strichartz.GaussianSchurPoint008
+public import Strichartz.GaussianSchurPoint009
+import all Strichartz.GaussianSchurPoint009
+public import Strichartz.GaussianSchurPoint010
+import all Strichartz.GaussianSchurPoint010
+public import Strichartz.GaussianSchurPoint011
+import all Strichartz.GaussianSchurPoint011
+public import Strichartz.GaussianSchurPoint012
+import all Strichartz.GaussianSchurPoint012
+public import Strichartz.GaussianSchurPoint013
+import all Strichartz.GaussianSchurPoint013
+public import Strichartz.GaussianSchurPoint014
+import all Strichartz.GaussianSchurPoint014
+public import Strichartz.GaussianSchurPoint015
+import all Strichartz.GaussianSchurPoint015
+public import Strichartz.GaussianSchurPoint016
+import all Strichartz.GaussianSchurPoint016
+public import Strichartz.GaussianSchurPoint017
+import all Strichartz.GaussianSchurPoint017
+public import Strichartz.GaussianSchurPoint018
+import all Strichartz.GaussianSchurPoint018
+public import Strichartz.GaussianSchurPoint019
+import all Strichartz.GaussianSchurPoint019
+public import Strichartz.GaussianSchurPoint020
+import all Strichartz.GaussianSchurPoint020
+public import Strichartz.GaussianSchurPoint021
+import all Strichartz.GaussianSchurPoint021
+public import Strichartz.GaussianSchurPoint022
+import all Strichartz.GaussianSchurPoint022
+public import Strichartz.GaussianSchurPoint023
+import all Strichartz.GaussianSchurPoint023
+public import Strichartz.GaussianSchurPoint024
+import all Strichartz.GaussianSchurPoint024
+public import Strichartz.GaussianSchurPoint025
+import all Strichartz.GaussianSchurPoint025
+public import Strichartz.GaussianSchurPoint026
+import all Strichartz.GaussianSchurPoint026
+public import Strichartz.GaussianSchurPoint027
+import all Strichartz.GaussianSchurPoint027
+public import Strichartz.GaussianSchurPoint028
+import all Strichartz.GaussianSchurPoint028
+public import Strichartz.GaussianSchurPoint029
+import all Strichartz.GaussianSchurPoint029
+public import Strichartz.GaussianSchurPoint030
+import all Strichartz.GaussianSchurPoint030
+public import Strichartz.GaussianSchurPoint031
+import all Strichartz.GaussianSchurPoint031
+public import Strichartz.GaussianSchurPoint032
+import all Strichartz.GaussianSchurPoint032
+public import Strichartz.GaussianSchurPoint033
+import all Strichartz.GaussianSchurPoint033
+public import Strichartz.GaussianSchurPoint034
+import all Strichartz.GaussianSchurPoint034
+public import Strichartz.GaussianSchurPoint035
+import all Strichartz.GaussianSchurPoint035
+public import Strichartz.GaussianSchurPoint036
+import all Strichartz.GaussianSchurPoint036
+public import Strichartz.GaussianSchurPoint037
+import all Strichartz.GaussianSchurPoint037
+public import Strichartz.GaussianSchurPoint038
+import all Strichartz.GaussianSchurPoint038
+public import Strichartz.GaussianSchurPoint039
+import all Strichartz.GaussianSchurPoint039
+public import Strichartz.GaussianSchurPoint040
+import all Strichartz.GaussianSchurPoint040
+public import Strichartz.GaussianSchurPoint041
+import all Strichartz.GaussianSchurPoint041
+public import Strichartz.GaussianSchurPoint042
+import all Strichartz.GaussianSchurPoint042
+public import Strichartz.GaussianSchurPoint043
+import all Strichartz.GaussianSchurPoint043
+public import Strichartz.GaussianSchurPoint044
+import all Strichartz.GaussianSchurPoint044
+public import Strichartz.GaussianSchurPoint045
+import all Strichartz.GaussianSchurPoint045
+public import Strichartz.GaussianSchurPoint046
+import all Strichartz.GaussianSchurPoint046
+public import Strichartz.GaussianSchurPoint047
+import all Strichartz.GaussianSchurPoint047
+public import Strichartz.GaussianSchurPoint048
+import all Strichartz.GaussianSchurPoint048
+public import Strichartz.GaussianSchurPoint049
+import all Strichartz.GaussianSchurPoint049
+public import Strichartz.GaussianSchurPoint050
+import all Strichartz.GaussianSchurPoint050
+public import Strichartz.GaussianSchurPoint051
+import all Strichartz.GaussianSchurPoint051
+public import Strichartz.GaussianSchurPoint052
+import all Strichartz.GaussianSchurPoint052
+public import Strichartz.GaussianSchurPoint053
+import all Strichartz.GaussianSchurPoint053
+public import Strichartz.GaussianSchurPoint054
+import all Strichartz.GaussianSchurPoint054
+public import Strichartz.GaussianSchurPoint055
+import all Strichartz.GaussianSchurPoint055
+public import Strichartz.GaussianSchurPoint056
+import all Strichartz.GaussianSchurPoint056
+public import Strichartz.GaussianSchurPoint057
+import all Strichartz.GaussianSchurPoint057
+public import Strichartz.GaussianSchurPoint058
+import all Strichartz.GaussianSchurPoint058
+public import Strichartz.GaussianSchurPoint059
+import all Strichartz.GaussianSchurPoint059
+public import Strichartz.GaussianSchurPoint060
+import all Strichartz.GaussianSchurPoint060
+public import Strichartz.GaussianSchurPoint061
+import all Strichartz.GaussianSchurPoint061
+public import Strichartz.GaussianSchurPoint062
+import all Strichartz.GaussianSchurPoint062
+public import Strichartz.GaussianSchurPoint063
+import all Strichartz.GaussianSchurPoint063
+public import Strichartz.GaussianSchurPoint064
+import all Strichartz.GaussianSchurPoint064
+public import Strichartz.GaussianSchurPoint065
+import all Strichartz.GaussianSchurPoint065
+public import Strichartz.GaussianSchurPoint066
+import all Strichartz.GaussianSchurPoint066
+public import Strichartz.GaussianSchurPoint067
+import all Strichartz.GaussianSchurPoint067
+public import Strichartz.GaussianSchurPoint068
+import all Strichartz.GaussianSchurPoint068
+public import Strichartz.GaussianSchurPoint069
+import all Strichartz.GaussianSchurPoint069
+public import Strichartz.GaussianSchurPoint070
+import all Strichartz.GaussianSchurPoint070
+public import Strichartz.GaussianSchurPoint071
+import all Strichartz.GaussianSchurPoint071
+public import Strichartz.GaussianSchurPoint072
+import all Strichartz.GaussianSchurPoint072
+public import Strichartz.GaussianSchurPoint073
+import all Strichartz.GaussianSchurPoint073
+public import Strichartz.GaussianSchurPoint074
+import all Strichartz.GaussianSchurPoint074
+public import Strichartz.GaussianSchurPoint075
+import all Strichartz.GaussianSchurPoint075
+public import Strichartz.GaussianSchurPoint076
+import all Strichartz.GaussianSchurPoint076
+public import Strichartz.GaussianSchurPoint077
+import all Strichartz.GaussianSchurPoint077
+public import Strichartz.GaussianSchurPoint078
+import all Strichartz.GaussianSchurPoint078
+public import Strichartz.GaussianSchurPoint079
+import all Strichartz.GaussianSchurPoint079
+public import Strichartz.GaussianSchurPoint080
+import all Strichartz.GaussianSchurPoint080
+public import Strichartz.GaussianSchurPoint081
+import all Strichartz.GaussianSchurPoint081
+public import Strichartz.GaussianSchurPoint082
+import all Strichartz.GaussianSchurPoint082
+public import Strichartz.GaussianSchurPoint083
+import all Strichartz.GaussianSchurPoint083
+public import Strichartz.GaussianSchurPoint084
+import all Strichartz.GaussianSchurPoint084
+public import Strichartz.GaussianSchurPoint085
+import all Strichartz.GaussianSchurPoint085
+public import Strichartz.GaussianSchurPoint086
+import all Strichartz.GaussianSchurPoint086
+public import Strichartz.GaussianSchurPoint087
+import all Strichartz.GaussianSchurPoint087
+public import Strichartz.GaussianSchurPoint088
+import all Strichartz.GaussianSchurPoint088
+public import Strichartz.GaussianSchurPoint089
+import all Strichartz.GaussianSchurPoint089
+public import Strichartz.GaussianSchurPoint090
+import all Strichartz.GaussianSchurPoint090
+public import Strichartz.GaussianSchurPoint091
+import all Strichartz.GaussianSchurPoint091
+public import Strichartz.GaussianSchurPoint092
+import all Strichartz.GaussianSchurPoint092
+public import Strichartz.GaussianSchurPoint093
+import all Strichartz.GaussianSchurPoint093
+public import Strichartz.GaussianSchurPoint094
+import all Strichartz.GaussianSchurPoint094
+public import Strichartz.GaussianSchurPoint095
+import all Strichartz.GaussianSchurPoint095
+public import Strichartz.GaussianSchurPoint096
+import all Strichartz.GaussianSchurPoint096
+public import Strichartz.GaussianSchurPoint097
+import all Strichartz.GaussianSchurPoint097
+public import Strichartz.GaussianSchurPoint098
+import all Strichartz.GaussianSchurPoint098
+public import Strichartz.GaussianSchurPoint099
+import all Strichartz.GaussianSchurPoint099
+public import Strichartz.GaussianSchurPoint100
+import all Strichartz.GaussianSchurPoint100
+public import Strichartz.GaussianSchurPoint101
+import all Strichartz.GaussianSchurPoint101
+public import Strichartz.GaussianSchurPoint102
+import all Strichartz.GaussianSchurPoint102
+public import Strichartz.GaussianSchurPoint103
+import all Strichartz.GaussianSchurPoint103
+public import Strichartz.GaussianSchurPoint104
+import all Strichartz.GaussianSchurPoint104
+public import Strichartz.GaussianSchurPoint105
+import all Strichartz.GaussianSchurPoint105
+public import Strichartz.GaussianSchurPoint106
+import all Strichartz.GaussianSchurPoint106
+public import Strichartz.GaussianSchurPoint107
+import all Strichartz.GaussianSchurPoint107
+public import Strichartz.GaussianSchurPoint108
+import all Strichartz.GaussianSchurPoint108
+public import Strichartz.GaussianSchurPoint109
+import all Strichartz.GaussianSchurPoint109
+public import Strichartz.GaussianSchurPoint110
+import all Strichartz.GaussianSchurPoint110
+public import Strichartz.GaussianSchurPoint111
+import all Strichartz.GaussianSchurPoint111
+public import Strichartz.GaussianSchurPoint112
+import all Strichartz.GaussianSchurPoint112
+public import Strichartz.GaussianSchurPoint113
+import all Strichartz.GaussianSchurPoint113
+public import Strichartz.GaussianSchurPoint114
+import all Strichartz.GaussianSchurPoint114
+public import Strichartz.GaussianSchurPoint115
+import all Strichartz.GaussianSchurPoint115
+public import Strichartz.GaussianSchurPoint116
+import all Strichartz.GaussianSchurPoint116
+public import Strichartz.GaussianSchurPoint117
+import all Strichartz.GaussianSchurPoint117
+public import Strichartz.GaussianSchurPoint118
+import all Strichartz.GaussianSchurPoint118
+public import Strichartz.GaussianSchurPoint119
+import all Strichartz.GaussianSchurPoint119
+public import Strichartz.GaussianSchurPoint120
+import all Strichartz.GaussianSchurPoint120
+public import Strichartz.GaussianSchurPoint121
+import all Strichartz.GaussianSchurPoint121
+public import Strichartz.GaussianSchurPoint122
+import all Strichartz.GaussianSchurPoint122
+public import Strichartz.GaussianSchurPoint123
+import all Strichartz.GaussianSchurPoint123
+public import Strichartz.GaussianSchurPoint124
+import all Strichartz.GaussianSchurPoint124
+public import Strichartz.GaussianSchurPoint125
+import all Strichartz.GaussianSchurPoint125
+public import Strichartz.GaussianSchurPoint126
+import all Strichartz.GaussianSchurPoint126
+public import Strichartz.GaussianSchurPoint127
+import all Strichartz.GaussianSchurPoint127
+public import Strichartz.GaussianSchurPoint128
+import all Strichartz.GaussianSchurPoint128
+public import Strichartz.GaussianSchurPoint129
+import all Strichartz.GaussianSchurPoint129
+public import Strichartz.GaussianSchurPoint130
+import all Strichartz.GaussianSchurPoint130
+public import Strichartz.GaussianSchurPoint131
+import all Strichartz.GaussianSchurPoint131
+public import Strichartz.GaussianSchurPoint132
+import all Strichartz.GaussianSchurPoint132
+public import Strichartz.GaussianSchurPoint133
+import all Strichartz.GaussianSchurPoint133
+public import Strichartz.GaussianSchurPoint134
+import all Strichartz.GaussianSchurPoint134
+public import Strichartz.GaussianSchurPoint135
+import all Strichartz.GaussianSchurPoint135
+public import Strichartz.GaussianSchurPoint136
+import all Strichartz.GaussianSchurPoint136
+public import Strichartz.GaussianSchurPoint137
+import all Strichartz.GaussianSchurPoint137
+public import Strichartz.GaussianSchurPoint138
+import all Strichartz.GaussianSchurPoint138
+public import Strichartz.GaussianSchurPoint139
+import all Strichartz.GaussianSchurPoint139
+public import Strichartz.GaussianSchurPoint140
+import all Strichartz.GaussianSchurPoint140
+public import Strichartz.GaussianSchurPoint141
+import all Strichartz.GaussianSchurPoint141
+public import Strichartz.GaussianSchurPoint142
+import all Strichartz.GaussianSchurPoint142
+public import Strichartz.GaussianSchurPoint143
+import all Strichartz.GaussianSchurPoint143
+public import Strichartz.GaussianSchurPoint144
+import all Strichartz.GaussianSchurPoint144
+public import Strichartz.GaussianSchurPoint145
+import all Strichartz.GaussianSchurPoint145
+public import Strichartz.GaussianSchurPoint146
+import all Strichartz.GaussianSchurPoint146
+public import Strichartz.GaussianSchurPoint147
+import all Strichartz.GaussianSchurPoint147
+public import Strichartz.GaussianSchurPoint148
+import all Strichartz.GaussianSchurPoint148
+public import Strichartz.GaussianSchurPoint149
+import all Strichartz.GaussianSchurPoint149
+public import Strichartz.GaussianSchurPoint150
+import all Strichartz.GaussianSchurPoint150
+public import Strichartz.GaussianSchurPoint151
+import all Strichartz.GaussianSchurPoint151
+public import Strichartz.GaussianSchurPoint152
+import all Strichartz.GaussianSchurPoint152
+public import Strichartz.GaussianSchurPoint153
+import all Strichartz.GaussianSchurPoint153
+public import Strichartz.GaussianSchurPoint154
+import all Strichartz.GaussianSchurPoint154
+public import Strichartz.GaussianSchurPoint155
+import all Strichartz.GaussianSchurPoint155
+public import Strichartz.GaussianSchurPoint156
+import all Strichartz.GaussianSchurPoint156
+public import Strichartz.GaussianSchurPoint157
+import all Strichartz.GaussianSchurPoint157
+public import Strichartz.GaussianSchurPoint158
+import all Strichartz.GaussianSchurPoint158
+public import Strichartz.GaussianSchurPoint159
+import all Strichartz.GaussianSchurPoint159
+public import Strichartz.GaussianSchurPoint160
+import all Strichartz.GaussianSchurPoint160
+public import Strichartz.GaussianSchurPoint161
+import all Strichartz.GaussianSchurPoint161
+public import Strichartz.GaussianSchurPoint162
+import all Strichartz.GaussianSchurPoint162
+public import Strichartz.GaussianSchurPoint163
+import all Strichartz.GaussianSchurPoint163
+public import Strichartz.GaussianSchurPoint164
+import all Strichartz.GaussianSchurPoint164
+public import Strichartz.GaussianSchurPoint165
+import all Strichartz.GaussianSchurPoint165
+public import Strichartz.GaussianSchurPoint166
+import all Strichartz.GaussianSchurPoint166
+public import Strichartz.GaussianSchurPoint167
+import all Strichartz.GaussianSchurPoint167
+public import Strichartz.GaussianSchurPoint168
+import all Strichartz.GaussianSchurPoint168
+public import Strichartz.GaussianSchurPoint169
+import all Strichartz.GaussianSchurPoint169
+public import Strichartz.GaussianSchurPoint170
+import all Strichartz.GaussianSchurPoint170
+public import Strichartz.GaussianSchurPoint171
+import all Strichartz.GaussianSchurPoint171
+public import Strichartz.GaussianSchurPoint172
+import all Strichartz.GaussianSchurPoint172
+public import Strichartz.GaussianSchurPoint173
+import all Strichartz.GaussianSchurPoint173
+public import Strichartz.GaussianSchurPoint174
+import all Strichartz.GaussianSchurPoint174
+public import Strichartz.GaussianSchurPoint175
+import all Strichartz.GaussianSchurPoint175
+public import Strichartz.GaussianSchurPoint176
+import all Strichartz.GaussianSchurPoint176
+public import Strichartz.GaussianSchurPoint177
+import all Strichartz.GaussianSchurPoint177
+public import Strichartz.GaussianSchurPoint178
+import all Strichartz.GaussianSchurPoint178
+public import Strichartz.GaussianSchurPoint179
+import all Strichartz.GaussianSchurPoint179
+public import Strichartz.GaussianSchurPoint180
+import all Strichartz.GaussianSchurPoint180
+public import Strichartz.GaussianSchurPoint181
+import all Strichartz.GaussianSchurPoint181
+public import Strichartz.GaussianSchurPoint182
+import all Strichartz.GaussianSchurPoint182
+public import Strichartz.GaussianSchurPoint183
+import all Strichartz.GaussianSchurPoint183
+public import Strichartz.GaussianSchurPoint184
+import all Strichartz.GaussianSchurPoint184
+public import Strichartz.GaussianSchurPoint185
+import all Strichartz.GaussianSchurPoint185
+public import Strichartz.GaussianSchurPoint186
+import all Strichartz.GaussianSchurPoint186
+public import Strichartz.GaussianSchurPoint187
+import all Strichartz.GaussianSchurPoint187
+public import Strichartz.GaussianSchurPoint188
+import all Strichartz.GaussianSchurPoint188
+public import Strichartz.GaussianSchurPoint189
+import all Strichartz.GaussianSchurPoint189
+public import Strichartz.GaussianSchurPoint190
+import all Strichartz.GaussianSchurPoint190
+public import Strichartz.GaussianSchurPoint191
+import all Strichartz.GaussianSchurPoint191
+public import Strichartz.GaussianSchurPoint192
+import all Strichartz.GaussianSchurPoint192
+public import Strichartz.GaussianSchurPoint193
+import all Strichartz.GaussianSchurPoint193
+public import Strichartz.GaussianSchurPoint194
+import all Strichartz.GaussianSchurPoint194
+public import Strichartz.GaussianSchurPoint195
+import all Strichartz.GaussianSchurPoint195
+public import Strichartz.GaussianSchurPoint196
+import all Strichartz.GaussianSchurPoint196
+public import Strichartz.GaussianSchurPoint197
+import all Strichartz.GaussianSchurPoint197
+public import Strichartz.GaussianSchurPoint198
+import all Strichartz.GaussianSchurPoint198
+public import Strichartz.GaussianSchurPoint199
+import all Strichartz.GaussianSchurPoint199
+public import Strichartz.GaussianSchurPoint200
+import all Strichartz.GaussianSchurPoint200
+public import Strichartz.GaussianSchurPoint201
+import all Strichartz.GaussianSchurPoint201
+public import Strichartz.GaussianSchurPoint202
+import all Strichartz.GaussianSchurPoint202
+public import Strichartz.GaussianSchurPoint203
+import all Strichartz.GaussianSchurPoint203
+public import Strichartz.GaussianSchurPoint204
+import all Strichartz.GaussianSchurPoint204
+public import Strichartz.GaussianSchurPoint205
+import all Strichartz.GaussianSchurPoint205
+public import Strichartz.GaussianSchurPoint206
+import all Strichartz.GaussianSchurPoint206
+public import Strichartz.GaussianSchurPoint207
+import all Strichartz.GaussianSchurPoint207
+public import Strichartz.GaussianSchurPoint208
+import all Strichartz.GaussianSchurPoint208
+public import Strichartz.GaussianSchurPoint209
+import all Strichartz.GaussianSchurPoint209
+public import Strichartz.GaussianSchurPoint210
+import all Strichartz.GaussianSchurPoint210
+public import Strichartz.GaussianSchurPoint211
+import all Strichartz.GaussianSchurPoint211
+public import Strichartz.GaussianSchurPoint212
+import all Strichartz.GaussianSchurPoint212
+public import Strichartz.GaussianSchurPoint213
+import all Strichartz.GaussianSchurPoint213
+public import Strichartz.GaussianSchurPoint214
+import all Strichartz.GaussianSchurPoint214
+public import Strichartz.GaussianSchurPoint215
+import all Strichartz.GaussianSchurPoint215
+public import Strichartz.GaussianSchurPoint216
+import all Strichartz.GaussianSchurPoint216
+public import Strichartz.GaussianSchurPoint217
+import all Strichartz.GaussianSchurPoint217
+public import Strichartz.GaussianSchurPoint218
+import all Strichartz.GaussianSchurPoint218
+public import Strichartz.GaussianSchurPoint219
+import all Strichartz.GaussianSchurPoint219
+public import Strichartz.GaussianSchurPoint220
+import all Strichartz.GaussianSchurPoint220
+public import Strichartz.GaussianSchurPoint221
+import all Strichartz.GaussianSchurPoint221
+public import Strichartz.GaussianSchurPoint222
+import all Strichartz.GaussianSchurPoint222
+public import Strichartz.GaussianSchurPoint223
+import all Strichartz.GaussianSchurPoint223
+public import Strichartz.GaussianSchurPoint224
+import all Strichartz.GaussianSchurPoint224
+public import Strichartz.GaussianSchurPoint225
+import all Strichartz.GaussianSchurPoint225
+public import Strichartz.GaussianSchurPoint226
+import all Strichartz.GaussianSchurPoint226
+public import Strichartz.GaussianSchurPoint227
+import all Strichartz.GaussianSchurPoint227
+public import Strichartz.GaussianSchurPoint228
+import all Strichartz.GaussianSchurPoint228
+public import Strichartz.GaussianSchurPoint229
+import all Strichartz.GaussianSchurPoint229
+public import Strichartz.GaussianSchurPoint230
+import all Strichartz.GaussianSchurPoint230
+public import Strichartz.GaussianSchurPoint231
+import all Strichartz.GaussianSchurPoint231
+public import Strichartz.GaussianSchurPoint232
+import all Strichartz.GaussianSchurPoint232
+public import Strichartz.GaussianSchurPoint233
+import all Strichartz.GaussianSchurPoint233
+public import Strichartz.GaussianSchurPoint234
+import all Strichartz.GaussianSchurPoint234
+public import Strichartz.GaussianSchurPoint235
+import all Strichartz.GaussianSchurPoint235
+public import Strichartz.GaussianSchurPoint236
+import all Strichartz.GaussianSchurPoint236
+public import Strichartz.GaussianSchurPoint237
+import all Strichartz.GaussianSchurPoint237
+public import Strichartz.GaussianSchurPoint238
+import all Strichartz.GaussianSchurPoint238
+public import Strichartz.GaussianSchurPoint239
+import all Strichartz.GaussianSchurPoint239
+public import Strichartz.GaussianSchurPoint240
+import all Strichartz.GaussianSchurPoint240
+public import Strichartz.GaussianSchurPoint241
+import all Strichartz.GaussianSchurPoint241
+public import Strichartz.GaussianSchurPoint242
+import all Strichartz.GaussianSchurPoint242
+public import Strichartz.GaussianSchurPoint243
+import all Strichartz.GaussianSchurPoint243
+public import Strichartz.GaussianSchurPoint244
+import all Strichartz.GaussianSchurPoint244
+public import Strichartz.GaussianSchurPoint245
+import all Strichartz.GaussianSchurPoint245
+public import Strichartz.GaussianSchurPoint246
+import all Strichartz.GaussianSchurPoint246
+public import Strichartz.GaussianSchurPoint247
+import all Strichartz.GaussianSchurPoint247
+public import Strichartz.GaussianSchurPoint248
+import all Strichartz.GaussianSchurPoint248
+public import Strichartz.GaussianSchurPoint249
+import all Strichartz.GaussianSchurPoint249
+public import Strichartz.GaussianSchurPoint250
+import all Strichartz.GaussianSchurPoint250
+public import Strichartz.GaussianSchurPoint251
+import all Strichartz.GaussianSchurPoint251
+public import Strichartz.GaussianSchurPoint252
+import all Strichartz.GaussianSchurPoint252
+public import Strichartz.GaussianSchurPoint253
+import all Strichartz.GaussianSchurPoint253
+public import Strichartz.GaussianSchurPoint254
+import all Strichartz.GaussianSchurPoint254
+public import Strichartz.GaussianSchurPoint255
+import all Strichartz.GaussianSchurPoint255
+public import Strichartz.GaussianSchurPoint256
+import all Strichartz.GaussianSchurPoint256
+public import Strichartz.GaussianSchurPoint257
+import all Strichartz.GaussianSchurPoint257
+public import Strichartz.GaussianSchurPoint258
+import all Strichartz.GaussianSchurPoint258
+public import Strichartz.GaussianSchurPoint259
+import all Strichartz.GaussianSchurPoint259
+public import Strichartz.GaussianSchurPoint260
+import all Strichartz.GaussianSchurPoint260
+public import Strichartz.GaussianSchurPoint261
+import all Strichartz.GaussianSchurPoint261
+public import Strichartz.GaussianSchurPoint262
+import all Strichartz.GaussianSchurPoint262
+public import Strichartz.GaussianSchurPoint263
+import all Strichartz.GaussianSchurPoint263
+public import Strichartz.GaussianSchurPoint264
+import all Strichartz.GaussianSchurPoint264
+public import Strichartz.GaussianSchurPoint265
+import all Strichartz.GaussianSchurPoint265
+public import Strichartz.GaussianSchurPoint266
+import all Strichartz.GaussianSchurPoint266
+public import Strichartz.GaussianSchurPoint267
+import all Strichartz.GaussianSchurPoint267
+public import Strichartz.GaussianSchurPoint268
+import all Strichartz.GaussianSchurPoint268
+public import Strichartz.GaussianSchurPoint269
+import all Strichartz.GaussianSchurPoint269
+public import Strichartz.GaussianSchurPoint270
+import all Strichartz.GaussianSchurPoint270
+public import Strichartz.GaussianSchurPoint271
+import all Strichartz.GaussianSchurPoint271
+public import Strichartz.GaussianSchurPoint272
+import all Strichartz.GaussianSchurPoint272
+public import Strichartz.GaussianSchurPoint273
+import all Strichartz.GaussianSchurPoint273
+public import Strichartz.GaussianSchurPoint274
+import all Strichartz.GaussianSchurPoint274
+public import Strichartz.GaussianSchurPoint275
+import all Strichartz.GaussianSchurPoint275
+public import Strichartz.GaussianSchurPoint276
+import all Strichartz.GaussianSchurPoint276
+public import Strichartz.GaussianSchurPoint277
+import all Strichartz.GaussianSchurPoint277
+public import Strichartz.GaussianSchurPoint278
+import all Strichartz.GaussianSchurPoint278
+public import Strichartz.GaussianSchurPoint279
+import all Strichartz.GaussianSchurPoint279
+public import Strichartz.GaussianSchurPoint280
+import all Strichartz.GaussianSchurPoint280
+public import Strichartz.GaussianSchurPoint281
+import all Strichartz.GaussianSchurPoint281
+public import Strichartz.GaussianSchurPoint282
+import all Strichartz.GaussianSchurPoint282
+public import Strichartz.GaussianSchurPoint283
+import all Strichartz.GaussianSchurPoint283
+public import Strichartz.GaussianSchurPoint284
+import all Strichartz.GaussianSchurPoint284
+public import Strichartz.GaussianSchurPoint285
+import all Strichartz.GaussianSchurPoint285
+public import Strichartz.GaussianSchurPoint286
+import all Strichartz.GaussianSchurPoint286
+public import Strichartz.GaussianSchurPoint287
+import all Strichartz.GaussianSchurPoint287
+public import Strichartz.GaussianSchurPoint288
+import all Strichartz.GaussianSchurPoint288
+public import Strichartz.GaussianSchurPoint289
+import all Strichartz.GaussianSchurPoint289
+public import Strichartz.GaussianSchurPoint290
+import all Strichartz.GaussianSchurPoint290
+public import Strichartz.GaussianSchurPoint291
+import all Strichartz.GaussianSchurPoint291
+public import Strichartz.GaussianSchurPoint292
+import all Strichartz.GaussianSchurPoint292
+public import Strichartz.GaussianSchurPoint293
+import all Strichartz.GaussianSchurPoint293
+public import Strichartz.GaussianSchurPoint294
+import all Strichartz.GaussianSchurPoint294
+public import Strichartz.GaussianSchurPoint295
+import all Strichartz.GaussianSchurPoint295
+public import Strichartz.GaussianSchurPoint296
+import all Strichartz.GaussianSchurPoint296
+public import Strichartz.GaussianSchurPoint297
+import all Strichartz.GaussianSchurPoint297
+public import Strichartz.GaussianSchurPoint298
+import all Strichartz.GaussianSchurPoint298
+public import Strichartz.GaussianSchurPoint299
+import all Strichartz.GaussianSchurPoint299
+public import Strichartz.GaussianSchurPoint300
+import all Strichartz.GaussianSchurPoint300
+public import Strichartz.GaussianSchurPoint301
+import all Strichartz.GaussianSchurPoint301
+public import Strichartz.GaussianSchurPoint302
+import all Strichartz.GaussianSchurPoint302
+public import Strichartz.GaussianSchurPoint303
+import all Strichartz.GaussianSchurPoint303
+public import Strichartz.GaussianSchurPoint304
+import all Strichartz.GaussianSchurPoint304
+public import Strichartz.GaussianSchurPoint305
+import all Strichartz.GaussianSchurPoint305
+public import Strichartz.GaussianSchurPoint306
+import all Strichartz.GaussianSchurPoint306
+public import Strichartz.GaussianSchurPoint307
+import all Strichartz.GaussianSchurPoint307
+public import Strichartz.GaussianSchurPoint308
+import all Strichartz.GaussianSchurPoint308
+public import Strichartz.GaussianSchurPoint309
+import all Strichartz.GaussianSchurPoint309
+public import Strichartz.GaussianSchurPoint310
+import all Strichartz.GaussianSchurPoint310
+public import Strichartz.GaussianSchurPoint311
+import all Strichartz.GaussianSchurPoint311
+public import Strichartz.GaussianSchurPoint312
+import all Strichartz.GaussianSchurPoint312
+public import Strichartz.GaussianSchurPoint313
+import all Strichartz.GaussianSchurPoint313
+public import Strichartz.GaussianSchurPoint314
+import all Strichartz.GaussianSchurPoint314
+public import Strichartz.GaussianSchurPoint315
+import all Strichartz.GaussianSchurPoint315
+public import Strichartz.GaussianSchurPoint316
+import all Strichartz.GaussianSchurPoint316
+public import Strichartz.GaussianSchurPoint317
+import all Strichartz.GaussianSchurPoint317
+public import Strichartz.GaussianSchurPoint318
+import all Strichartz.GaussianSchurPoint318
+public import Strichartz.GaussianSchurPoint319
+import all Strichartz.GaussianSchurPoint319
+public import Strichartz.GaussianSchurPoint320
+import all Strichartz.GaussianSchurPoint320
+public import Strichartz.GaussianSchurPoint321
+import all Strichartz.GaussianSchurPoint321
+public import Strichartz.GaussianSchurPoint322
+import all Strichartz.GaussianSchurPoint322
+public import Strichartz.GaussianSchurPoint323
+import all Strichartz.GaussianSchurPoint323
+public import Strichartz.GaussianSchurPoint324
+import all Strichartz.GaussianSchurPoint324
+public import Strichartz.GaussianSchurPoint325
+import all Strichartz.GaussianSchurPoint325
+public import Strichartz.GaussianSchurPoint326
+import all Strichartz.GaussianSchurPoint326
+public import Strichartz.GaussianSchurPoint327
+import all Strichartz.GaussianSchurPoint327
+public import Strichartz.GaussianSchurPoint328
+import all Strichartz.GaussianSchurPoint328
+public import Strichartz.GaussianSchurPoint329
+import all Strichartz.GaussianSchurPoint329
+public import Strichartz.GaussianSchurPoint330
+import all Strichartz.GaussianSchurPoint330
+public import Strichartz.GaussianSchurPoint331
+import all Strichartz.GaussianSchurPoint331
+public import Strichartz.GaussianSchurPoint332
+import all Strichartz.GaussianSchurPoint332
+public import Strichartz.GaussianSchurPoint333
+import all Strichartz.GaussianSchurPoint333
+public import Strichartz.GaussianSchurPoint334
+import all Strichartz.GaussianSchurPoint334
+public import Strichartz.GaussianSchurPoint335
+import all Strichartz.GaussianSchurPoint335
+public import Strichartz.GaussianSchurPoint336
+import all Strichartz.GaussianSchurPoint336
+public import Strichartz.GaussianSchurPoint337
+import all Strichartz.GaussianSchurPoint337
+public import Strichartz.GaussianSchurPoint338
+import all Strichartz.GaussianSchurPoint338
+public import Strichartz.GaussianSchurPoint339
+import all Strichartz.GaussianSchurPoint339
+public import Strichartz.GaussianSchurPoint340
+import all Strichartz.GaussianSchurPoint340
+public import Strichartz.GaussianSchurPoint341
+import all Strichartz.GaussianSchurPoint341
+public import Strichartz.GaussianSchurPoint342
+import all Strichartz.GaussianSchurPoint342
+public import Strichartz.GaussianSchurPoint343
+import all Strichartz.GaussianSchurPoint343
+public import Strichartz.GaussianSchurPoint344
+import all Strichartz.GaussianSchurPoint344
+public import Strichartz.GaussianSchurPoint345
+import all Strichartz.GaussianSchurPoint345
+public import Strichartz.GaussianSchurPoint346
+import all Strichartz.GaussianSchurPoint346
+public import Strichartz.GaussianSchurPoint347
+import all Strichartz.GaussianSchurPoint347
+public import Strichartz.GaussianSchurPoint348
+import all Strichartz.GaussianSchurPoint348
+public import Strichartz.GaussianSchurPoint349
+import all Strichartz.GaussianSchurPoint349
+public import Strichartz.GaussianSchurPoint350
+import all Strichartz.GaussianSchurPoint350
+public import Strichartz.GaussianSchurPoint351
+import all Strichartz.GaussianSchurPoint351
+public import Strichartz.GaussianSchurPoint352
+import all Strichartz.GaussianSchurPoint352
+public import Strichartz.GaussianSchurPoint353
+import all Strichartz.GaussianSchurPoint353
+public import Strichartz.GaussianSchurPoint354
+import all Strichartz.GaussianSchurPoint354
+public import Strichartz.GaussianSchurPoint355
+import all Strichartz.GaussianSchurPoint355
+public import Strichartz.GaussianSchurPoint356
+import all Strichartz.GaussianSchurPoint356
+public import Strichartz.GaussianSchurPoint357
+import all Strichartz.GaussianSchurPoint357
+public import Strichartz.GaussianSchurPoint358
+import all Strichartz.GaussianSchurPoint358
+public import Strichartz.GaussianSchurPoint359
+import all Strichartz.GaussianSchurPoint359
+public import Strichartz.GaussianSchurPoint360
+import all Strichartz.GaussianSchurPoint360
+public import Strichartz.GaussianSchurPoint361
+import all Strichartz.GaussianSchurPoint361
+public import Strichartz.GaussianSchurPoint362
+import all Strichartz.GaussianSchurPoint362
+public import Strichartz.GaussianSchurPoint363
+import all Strichartz.GaussianSchurPoint363
+public import Strichartz.GaussianSchurPoint364
+import all Strichartz.GaussianSchurPoint364
+public import Strichartz.GaussianSchurPoint365
+import all Strichartz.GaussianSchurPoint365
+public import Strichartz.GaussianSchurPoint366
+import all Strichartz.GaussianSchurPoint366
+public import Strichartz.GaussianSchurPoint367
+import all Strichartz.GaussianSchurPoint367
+public import Strichartz.GaussianSchurPoint368
+import all Strichartz.GaussianSchurPoint368
+public import Strichartz.GaussianSchurPoint369
+import all Strichartz.GaussianSchurPoint369
+public import Strichartz.GaussianSchurPoint370
+import all Strichartz.GaussianSchurPoint370
+public import Strichartz.GaussianSchurPoint371
+import all Strichartz.GaussianSchurPoint371
+public import Strichartz.GaussianSchurPoint372
+import all Strichartz.GaussianSchurPoint372
+public import Strichartz.GaussianSchurPoint373
+import all Strichartz.GaussianSchurPoint373
+public import Strichartz.GaussianSchurPoint374
+import all Strichartz.GaussianSchurPoint374
+public import Strichartz.GaussianSchurPoint375
+import all Strichartz.GaussianSchurPoint375
+public import Strichartz.GaussianSchurPoint376
+import all Strichartz.GaussianSchurPoint376
+public import Strichartz.GaussianSchurPoint377
+import all Strichartz.GaussianSchurPoint377
+public import Strichartz.GaussianSchurPoint378
+import all Strichartz.GaussianSchurPoint378
+public import Strichartz.GaussianSchurPoint379
+import all Strichartz.GaussianSchurPoint379
+public import Strichartz.GaussianSchurPoint380
+import all Strichartz.GaussianSchurPoint380
+public import Strichartz.GaussianSchurPoint381
+import all Strichartz.GaussianSchurPoint381
+public import Strichartz.GaussianSchurPoint382
+import all Strichartz.GaussianSchurPoint382
+public import Strichartz.GaussianSchurPoint383
+import all Strichartz.GaussianSchurPoint383
+public import Strichartz.GaussianSchurPoint384
+import all Strichartz.GaussianSchurPoint384
+public import Strichartz.GaussianSchurPoint385
+import all Strichartz.GaussianSchurPoint385
+public import Strichartz.GaussianSchurPoint386
+import all Strichartz.GaussianSchurPoint386
+public import Strichartz.GaussianSchurPoint387
+import all Strichartz.GaussianSchurPoint387
+public import Strichartz.GaussianSchurPoint388
+import all Strichartz.GaussianSchurPoint388
+public import Strichartz.GaussianSchurPoint389
+import all Strichartz.GaussianSchurPoint389
+public import Strichartz.GaussianSchurPoint390
+import all Strichartz.GaussianSchurPoint390
+public import Strichartz.GaussianSchurPoint391
+import all Strichartz.GaussianSchurPoint391
+public import Strichartz.GaussianSchurPoint392
+import all Strichartz.GaussianSchurPoint392
+public import Strichartz.GaussianSchurPoint393
+import all Strichartz.GaussianSchurPoint393
+public import Strichartz.GaussianSchurPoint394
+import all Strichartz.GaussianSchurPoint394
+public import Strichartz.GaussianSchurPoint395
+import all Strichartz.GaussianSchurPoint395
+public import Strichartz.GaussianSchurPoint396
+import all Strichartz.GaussianSchurPoint396
+public import Strichartz.GaussianSchurPoint397
+import all Strichartz.GaussianSchurPoint397
+public import Strichartz.GaussianSchurPoint398
+import all Strichartz.GaussianSchurPoint398
+public import Strichartz.GaussianSchurPoint399
+import all Strichartz.GaussianSchurPoint399
+public import Strichartz.GaussianSchurPoint400
+import all Strichartz.GaussianSchurPoint400
+public import Strichartz.GaussianSchurPoint401
+import all Strichartz.GaussianSchurPoint401
+public import Strichartz.GaussianSchurPoint402
+import all Strichartz.GaussianSchurPoint402
+public import Strichartz.GaussianSchurPoint403
+import all Strichartz.GaussianSchurPoint403
+public import Strichartz.GaussianSchurPoint404
+import all Strichartz.GaussianSchurPoint404
+public import Strichartz.GaussianSchurPoint405
+import all Strichartz.GaussianSchurPoint405
+public import Strichartz.GaussianSchurPoint406
+import all Strichartz.GaussianSchurPoint406
+public import Strichartz.GaussianSchurPoint407
+import all Strichartz.GaussianSchurPoint407
+public import Strichartz.GaussianSchurPoint408
+import all Strichartz.GaussianSchurPoint408
+public import Strichartz.GaussianSchurPoint409
+import all Strichartz.GaussianSchurPoint409
+public import Strichartz.GaussianSchurPoint410
+import all Strichartz.GaussianSchurPoint410
+public import Strichartz.GaussianSchurPoint411
+import all Strichartz.GaussianSchurPoint411
+public import Strichartz.GaussianSchurPoint412
+import all Strichartz.GaussianSchurPoint412
+public import Strichartz.GaussianSchurPoint413
+import all Strichartz.GaussianSchurPoint413
+public import Strichartz.GaussianSchurPoint414
+import all Strichartz.GaussianSchurPoint414
+public import Strichartz.GaussianSchurPoint415
+import all Strichartz.GaussianSchurPoint415
+public import Strichartz.GaussianSchurPoint416
+import all Strichartz.GaussianSchurPoint416
+public import Strichartz.GaussianSchurPoint417
+import all Strichartz.GaussianSchurPoint417
+public import Strichartz.GaussianSchurPoint418
+import all Strichartz.GaussianSchurPoint418
+public import Strichartz.GaussianSchurPoint419
+import all Strichartz.GaussianSchurPoint419
+public import Strichartz.GaussianSchurPoint420
+import all Strichartz.GaussianSchurPoint420
+public import Strichartz.GaussianSchurPoint421
+import all Strichartz.GaussianSchurPoint421
+public import Strichartz.GaussianSchurPoint422
+import all Strichartz.GaussianSchurPoint422
+public import Strichartz.GaussianSchurPoint423
+import all Strichartz.GaussianSchurPoint423
+public import Strichartz.GaussianSchurPoint424
+import all Strichartz.GaussianSchurPoint424
+public import Strichartz.GaussianSchurPoint425
+import all Strichartz.GaussianSchurPoint425
+public import Strichartz.GaussianSchurPoint426
+import all Strichartz.GaussianSchurPoint426
+public import Strichartz.GaussianSchurPoint427
+import all Strichartz.GaussianSchurPoint427
+public import Strichartz.GaussianSchurPoint428
+import all Strichartz.GaussianSchurPoint428
+public import Strichartz.GaussianSchurPoint429
+import all Strichartz.GaussianSchurPoint429
+public import Strichartz.GaussianSchurPoint430
+import all Strichartz.GaussianSchurPoint430
+public import Strichartz.GaussianSchurPoint431
+import all Strichartz.GaussianSchurPoint431
+public import Strichartz.GaussianSchurPoint432
+import all Strichartz.GaussianSchurPoint432
+public import Strichartz.GaussianSchurPoint433
+import all Strichartz.GaussianSchurPoint433
+public import Strichartz.GaussianSchurPoint434
+import all Strichartz.GaussianSchurPoint434
+public import Strichartz.GaussianSchurPoint435
+import all Strichartz.GaussianSchurPoint435
+public import Strichartz.GaussianSchurPoint436
+import all Strichartz.GaussianSchurPoint436
+public import Strichartz.GaussianSchurPoint437
+import all Strichartz.GaussianSchurPoint437
+public import Strichartz.GaussianSchurPoint438
+import all Strichartz.GaussianSchurPoint438
+public import Strichartz.GaussianSchurPoint439
+import all Strichartz.GaussianSchurPoint439
+public import Strichartz.GaussianSchurPoint440
+import all Strichartz.GaussianSchurPoint440
+public import Strichartz.GaussianSchurPoint441
+import all Strichartz.GaussianSchurPoint441
+public import Strichartz.GaussianSchurPoint442
+import all Strichartz.GaussianSchurPoint442
+public import Strichartz.GaussianSchurPoint443
+import all Strichartz.GaussianSchurPoint443
+public import Strichartz.GaussianSchurPoint444
+import all Strichartz.GaussianSchurPoint444
+public import Strichartz.GaussianSchurPoint445
+import all Strichartz.GaussianSchurPoint445
+public import Strichartz.GaussianSchurPoint446
+import all Strichartz.GaussianSchurPoint446
+public import Strichartz.GaussianSchurPoint447
+import all Strichartz.GaussianSchurPoint447
+public import Strichartz.GaussianSchurPoint448
+import all Strichartz.GaussianSchurPoint448
+public import Strichartz.GaussianSchurPoint449
+import all Strichartz.GaussianSchurPoint449
+public import Strichartz.GaussianSchurPoint450
+import all Strichartz.GaussianSchurPoint450
+public import Strichartz.GaussianSchurPoint451
+import all Strichartz.GaussianSchurPoint451
+public import Strichartz.GaussianSchurPoint452
+import all Strichartz.GaussianSchurPoint452
+public import Strichartz.GaussianSchurPoint453
+import all Strichartz.GaussianSchurPoint453
+public import Strichartz.GaussianSchurPoint454
+import all Strichartz.GaussianSchurPoint454
+public import Strichartz.GaussianSchurPoint455
+import all Strichartz.GaussianSchurPoint455
+public import Strichartz.GaussianSchurPoint456
+import all Strichartz.GaussianSchurPoint456
+public import Strichartz.GaussianSchurPoint457
+import all Strichartz.GaussianSchurPoint457
+public import Strichartz.GaussianSchurPoint458
+import all Strichartz.GaussianSchurPoint458
+public import Strichartz.GaussianSchurPoint459
+import all Strichartz.GaussianSchurPoint459
+public import Strichartz.GaussianSchurPoint460
+import all Strichartz.GaussianSchurPoint460
+public import Strichartz.GaussianSchurPoint461
+import all Strichartz.GaussianSchurPoint461
+public import Strichartz.GaussianSchurPoint462
+import all Strichartz.GaussianSchurPoint462
+public import Strichartz.GaussianSchurPoint463
+import all Strichartz.GaussianSchurPoint463
+public import Strichartz.GaussianSchurPoint464
+import all Strichartz.GaussianSchurPoint464
+public import Strichartz.GaussianSchurPoint465
+import all Strichartz.GaussianSchurPoint465
+public import Strichartz.GaussianSchurPoint466
+import all Strichartz.GaussianSchurPoint466
+public import Strichartz.GaussianSchurPoint467
+import all Strichartz.GaussianSchurPoint467
+public import Strichartz.GaussianSchurPoint468
+import all Strichartz.GaussianSchurPoint468
+public import Strichartz.GaussianSchurPoint469
+import all Strichartz.GaussianSchurPoint469
+public import Strichartz.GaussianSchurPoint470
+import all Strichartz.GaussianSchurPoint470
+public import Strichartz.GaussianSchurPoint471
+import all Strichartz.GaussianSchurPoint471
+public import Strichartz.GaussianSchurPoint472
+import all Strichartz.GaussianSchurPoint472
+public import Strichartz.GaussianSchurPoint473
+import all Strichartz.GaussianSchurPoint473
+public import Strichartz.GaussianSchurPoint474
+import all Strichartz.GaussianSchurPoint474
+public import Strichartz.GaussianSchurPoint475
+import all Strichartz.GaussianSchurPoint475
+public import Strichartz.GaussianSchurPoint476
+import all Strichartz.GaussianSchurPoint476
+public import Strichartz.GaussianSchurPoint477
+import all Strichartz.GaussianSchurPoint477
+public import Strichartz.GaussianSchurPoint478
+import all Strichartz.GaussianSchurPoint478
+public import Strichartz.GaussianSchurPoint479
+import all Strichartz.GaussianSchurPoint479
+public import Strichartz.GaussianSchurPoint480
+import all Strichartz.GaussianSchurPoint480
+public import Strichartz.GaussianSchurPoint481
+import all Strichartz.GaussianSchurPoint481
+public import Strichartz.GaussianSchurPoint482
+import all Strichartz.GaussianSchurPoint482
+public import Strichartz.GaussianSchurPoint483
+import all Strichartz.GaussianSchurPoint483
+public import Strichartz.GaussianSchurPoint484
+import all Strichartz.GaussianSchurPoint484
+public import Strichartz.GaussianSchurPoint485
+import all Strichartz.GaussianSchurPoint485
+public import Strichartz.GaussianSchurPoint486
+import all Strichartz.GaussianSchurPoint486
+public import Strichartz.GaussianSchurPoint487
+import all Strichartz.GaussianSchurPoint487
+public import Strichartz.GaussianSchurPoint488
+import all Strichartz.GaussianSchurPoint488
+public import Strichartz.GaussianSchurPoint489
+import all Strichartz.GaussianSchurPoint489
+public import Strichartz.GaussianSchurPoint490
+import all Strichartz.GaussianSchurPoint490
+public import Strichartz.GaussianSchurPoint491
+import all Strichartz.GaussianSchurPoint491
+public import Strichartz.GaussianSchurPoint492
+import all Strichartz.GaussianSchurPoint492
+public import Strichartz.GaussianSchurPoint493
+import all Strichartz.GaussianSchurPoint493
+public import Strichartz.GaussianSchurPoint494
+import all Strichartz.GaussianSchurPoint494
+public import Strichartz.GaussianSchurPoint495
+import all Strichartz.GaussianSchurPoint495
+public import Strichartz.GaussianSchurPoint496
+import all Strichartz.GaussianSchurPoint496
+public import Strichartz.GaussianSchurPoint497
+import all Strichartz.GaussianSchurPoint497
+public import Strichartz.GaussianSchurPoint498
+import all Strichartz.GaussianSchurPoint498
+public import Strichartz.GaussianSchurPoint499
+import all Strichartz.GaussianSchurPoint499
+public import Strichartz.GaussianSchurPoint500
+import all Strichartz.GaussianSchurPoint500
+public import Strichartz.GaussianSchurPoint501
+import all Strichartz.GaussianSchurPoint501
+public import Strichartz.GaussianSchurPoint502
+import all Strichartz.GaussianSchurPoint502
+public import Strichartz.GaussianSchurPoint503
+import all Strichartz.GaussianSchurPoint503
+public import Strichartz.GaussianSchurPoint504
+import all Strichartz.GaussianSchurPoint504
+public import Strichartz.GaussianSchurPoint505
+import all Strichartz.GaussianSchurPoint505
+public import Strichartz.GaussianSchurPoint506
+import all Strichartz.GaussianSchurPoint506
+public import Strichartz.GaussianSchurPoint507
+import all Strichartz.GaussianSchurPoint507
+public import Strichartz.GaussianSchurPoint508
+import all Strichartz.GaussianSchurPoint508
+public import Strichartz.GaussianSchurPoint509
+import all Strichartz.GaussianSchurPoint509
+public import Strichartz.GaussianSchurPoint510
+import all Strichartz.GaussianSchurPoint510
+public import Strichartz.GaussianSchurPoint511
+import all Strichartz.GaussianSchurPoint511
+public import Strichartz.GaussianSchurPoint512
+import all Strichartz.GaussianSchurPoint512
+public import Strichartz.GaussianSchurPoint513
+import all Strichartz.GaussianSchurPoint513
+public import Strichartz.GaussianSchurPoint514
+import all Strichartz.GaussianSchurPoint514
+public import Strichartz.GaussianSchurPoint515
+import all Strichartz.GaussianSchurPoint515
+public import Strichartz.GaussianSchurPoint516
+import all Strichartz.GaussianSchurPoint516
+public import Strichartz.GaussianSchurPoint517
+import all Strichartz.GaussianSchurPoint517
+public import Strichartz.GaussianSchurPoint518
+import all Strichartz.GaussianSchurPoint518
+public import Strichartz.GaussianSchurPoint519
+import all Strichartz.GaussianSchurPoint519
+public import Strichartz.GaussianSchurPoint520
+import all Strichartz.GaussianSchurPoint520
+public import Strichartz.GaussianSchurPoint521
+import all Strichartz.GaussianSchurPoint521
+public import Strichartz.GaussianSchurPoint522
+import all Strichartz.GaussianSchurPoint522
+public import Strichartz.GaussianSchurPoint523
+import all Strichartz.GaussianSchurPoint523
+public import Strichartz.GaussianSchurPoint524
+import all Strichartz.GaussianSchurPoint524
+public import Strichartz.GaussianSchurPoint525
+import all Strichartz.GaussianSchurPoint525
+public import Strichartz.GaussianSchurPoint526
+import all Strichartz.GaussianSchurPoint526
+public import Strichartz.GaussianSchurPoint527
+import all Strichartz.GaussianSchurPoint527
+public import Strichartz.GaussianSchurPoint528
+import all Strichartz.GaussianSchurPoint528
+public import Strichartz.GaussianSchurPoint529
+import all Strichartz.GaussianSchurPoint529
+public import Strichartz.GaussianSchurPoint530
+import all Strichartz.GaussianSchurPoint530
+public import Strichartz.GaussianSchurPoint531
+import all Strichartz.GaussianSchurPoint531
+public import Strichartz.GaussianSchurPoint532
+import all Strichartz.GaussianSchurPoint532
+public import Strichartz.GaussianSchurPoint533
+import all Strichartz.GaussianSchurPoint533
+public import Strichartz.GaussianSchurPoint534
+import all Strichartz.GaussianSchurPoint534
+public import Strichartz.GaussianSchurPoint535
+import all Strichartz.GaussianSchurPoint535
+public import Strichartz.GaussianSchurPoint536
+import all Strichartz.GaussianSchurPoint536
+public import Strichartz.GaussianSchurPoint537
+import all Strichartz.GaussianSchurPoint537
+public import Strichartz.GaussianSchurPoint538
+import all Strichartz.GaussianSchurPoint538
+public import Strichartz.GaussianSchurPoint539
+import all Strichartz.GaussianSchurPoint539
+public import Strichartz.GaussianSchurPoint540
+import all Strichartz.GaussianSchurPoint540
+public import Strichartz.GaussianSchurPoint541
+import all Strichartz.GaussianSchurPoint541
+public import Strichartz.GaussianSchurPoint542
+import all Strichartz.GaussianSchurPoint542
+public import Strichartz.GaussianSchurPoint543
+import all Strichartz.GaussianSchurPoint543
+public import Strichartz.GaussianSchurPoint544
+import all Strichartz.GaussianSchurPoint544
+public import Strichartz.GaussianSchurPoint545
+import all Strichartz.GaussianSchurPoint545
+public import Strichartz.GaussianSchurPoint546
+import all Strichartz.GaussianSchurPoint546
+public import Strichartz.GaussianSchurPoint547
+import all Strichartz.GaussianSchurPoint547
+public import Strichartz.GaussianSchurPoint548
+import all Strichartz.GaussianSchurPoint548
+public import Strichartz.GaussianSchurPoint549
+import all Strichartz.GaussianSchurPoint549
+public import Strichartz.GaussianSchurPoint550
+import all Strichartz.GaussianSchurPoint550
+public import Strichartz.GaussianSchurPoint551
+import all Strichartz.GaussianSchurPoint551
+public import Strichartz.GaussianSchurPoint552
+import all Strichartz.GaussianSchurPoint552
+public import Strichartz.GaussianSchurPoint553
+import all Strichartz.GaussianSchurPoint553
+public import Strichartz.GaussianSchurPoint554
+import all Strichartz.GaussianSchurPoint554
+public import Strichartz.GaussianSchurPoint555
+import all Strichartz.GaussianSchurPoint555
+public import Strichartz.GaussianSchurPoint556
+import all Strichartz.GaussianSchurPoint556
+public import Strichartz.GaussianSchurPoint557
+import all Strichartz.GaussianSchurPoint557
+public import Strichartz.GaussianSchurPoint558
+import all Strichartz.GaussianSchurPoint558
+public import Strichartz.GaussianSchurPoint559
+import all Strichartz.GaussianSchurPoint559
+public import Strichartz.GaussianSchurPoint560
+import all Strichartz.GaussianSchurPoint560
+public import Strichartz.GaussianSchurPoint561
+import all Strichartz.GaussianSchurPoint561
+public import Strichartz.GaussianSchurPoint562
+import all Strichartz.GaussianSchurPoint562
+public import Strichartz.GaussianSchurPoint563
+import all Strichartz.GaussianSchurPoint563
+public import Strichartz.GaussianSchurPoint564
+import all Strichartz.GaussianSchurPoint564
+public import Strichartz.GaussianSchurPoint565
+import all Strichartz.GaussianSchurPoint565
+public import Strichartz.GaussianSchurPoint566
+import all Strichartz.GaussianSchurPoint566
+public import Strichartz.GaussianSchurPoint567
+import all Strichartz.GaussianSchurPoint567
+public import Strichartz.GaussianSchurPoint568
+import all Strichartz.GaussianSchurPoint568
+public import Strichartz.GaussianSchurPoint569
+import all Strichartz.GaussianSchurPoint569
+public import Strichartz.GaussianSchurPoint570
+import all Strichartz.GaussianSchurPoint570
+public import Strichartz.GaussianSchurPoint571
+import all Strichartz.GaussianSchurPoint571
+public import Strichartz.GaussianSchurPoint572
+import all Strichartz.GaussianSchurPoint572
+public import Strichartz.GaussianSchurPoint573
+import all Strichartz.GaussianSchurPoint573
+public import Strichartz.GaussianSchurPoint574
+import all Strichartz.GaussianSchurPoint574
+public import Strichartz.GaussianSchurPoint575
+import all Strichartz.GaussianSchurPoint575
+public import Strichartz.GaussianSchurPoint576
+import all Strichartz.GaussianSchurPoint576
+public import Strichartz.GaussianSchurPoint577
+import all Strichartz.GaussianSchurPoint577
+public import Strichartz.GaussianSchurPoint578
+import all Strichartz.GaussianSchurPoint578
+public import Strichartz.GaussianSchurPoint579
+import all Strichartz.GaussianSchurPoint579
+public import Strichartz.GaussianSchurPoint580
+import all Strichartz.GaussianSchurPoint580
+public import Strichartz.GaussianSchurPoint581
+import all Strichartz.GaussianSchurPoint581
+public import Strichartz.GaussianSchurPoint582
+import all Strichartz.GaussianSchurPoint582
+public import Strichartz.GaussianSchurPoint583
+import all Strichartz.GaussianSchurPoint583
+public import Strichartz.GaussianSchurPoint584
+import all Strichartz.GaussianSchurPoint584
+public import Strichartz.GaussianSchurPoint585
+import all Strichartz.GaussianSchurPoint585
+public import Strichartz.GaussianSchurPoint586
+import all Strichartz.GaussianSchurPoint586
+public import Strichartz.GaussianSchurPoint587
+import all Strichartz.GaussianSchurPoint587
+public import Strichartz.GaussianSchurPoint588
+import all Strichartz.GaussianSchurPoint588
+public import Strichartz.GaussianSchurPoint589
+import all Strichartz.GaussianSchurPoint589
+public import Strichartz.GaussianSchurPoint590
+import all Strichartz.GaussianSchurPoint590
+public import Strichartz.GaussianSchurPoint591
+import all Strichartz.GaussianSchurPoint591
+public import Strichartz.GaussianSchurPoint592
+import all Strichartz.GaussianSchurPoint592
+public import Strichartz.GaussianSchurPoint593
+import all Strichartz.GaussianSchurPoint593
+public import Strichartz.GaussianSchurPoint594
+import all Strichartz.GaussianSchurPoint594
+public import Strichartz.GaussianSchurPoint595
+import all Strichartz.GaussianSchurPoint595
+public import Strichartz.GaussianSchurPoint596
+import all Strichartz.GaussianSchurPoint596
+public import Strichartz.GaussianSchurPoint597
+import all Strichartz.GaussianSchurPoint597
+public import Strichartz.GaussianSchurPoint598
+import all Strichartz.GaussianSchurPoint598
+public import Strichartz.GaussianSchurPoint599
+import all Strichartz.GaussianSchurPoint599
+public import Strichartz.GaussianSchurPoint600
+import all Strichartz.GaussianSchurPoint600
+
+import all Init.Data.Nat.Fold
+import all Init.Data.Rat.Basic
+
+set_option backward.isDefEq.respectTransparency false
+
+@[expose] public section
+
+/-! All 601 integer endpoint checks are proved in Lean's kernel.
+Connecting these exact data to the actual Gaussian integral is separate. -/
+namespace Strichartz.GaussianMoments.SchurTree
+set_option maxHeartbeats 0
+
+theorem all_endpoints (i : ℕ) (hi : i ≤ 600) : roundedEndpoint i = true := by
+  interval_cases i
+  · exact point_000
+  · exact point_001
+  · exact point_002
+  · exact point_003
+  · exact point_004
+  · exact point_005
+  · exact point_006
+  · exact point_007
+  · exact point_008
+  · exact point_009
+  · exact point_010
+  · exact point_011
+  · exact point_012
+  · exact point_013
+  · exact point_014
+  · exact point_015
+  · exact point_016
+  · exact point_017
+  · exact point_018
+  · exact point_019
+  · exact point_020
+  · exact point_021
+  · exact point_022
+  · exact point_023
+  · exact point_024
+  · exact point_025
+  · exact point_026
+  · exact point_027
+  · exact point_028
+  · exact point_029
+  · exact point_030
+  · exact point_031
+  · exact point_032
+  · exact point_033
+  · exact point_034
+  · exact point_035
+  · exact point_036
+  · exact point_037
+  · exact point_038
+  · exact point_039
+  · exact point_040
+  · exact point_041
+  · exact point_042
+  · exact point_043
+  · exact point_044
+  · exact point_045
+  · exact point_046
+  · exact point_047
+  · exact point_048
+  · exact point_049
+  · exact point_050
+  · exact point_051
+  · exact point_052
+  · exact point_053
+  · exact point_054
+  · exact point_055
+  · exact point_056
+  · exact point_057
+  · exact point_058
+  · exact point_059
+  · exact point_060
+  · exact point_061
+  · exact point_062
+  · exact point_063
+  · exact point_064
+  · exact point_065
+  · exact point_066
+  · exact point_067
+  · exact point_068
+  · exact point_069
+  · exact point_070
+  · exact point_071
+  · exact point_072
+  · exact point_073
+  · exact point_074
+  · exact point_075
+  · exact point_076
+  · exact point_077
+  · exact point_078
+  · exact point_079
+  · exact point_080
+  · exact point_081
+  · exact point_082
+  · exact point_083
+  · exact point_084
+  · exact point_085
+  · exact point_086
+  · exact point_087
+  · exact point_088
+  · exact point_089
+  · exact point_090
+  · exact point_091
+  · exact point_092
+  · exact point_093
+  · exact point_094
+  · exact point_095
+  · exact point_096
+  · exact point_097
+  · exact point_098
+  · exact point_099
+  · exact point_100
+  · exact point_101
+  · exact point_102
+  · exact point_103
+  · exact point_104
+  · exact point_105
+  · exact point_106
+  · exact point_107
+  · exact point_108
+  · exact point_109
+  · exact point_110
+  · exact point_111
+  · exact point_112
+  · exact point_113
+  · exact point_114
+  · exact point_115
+  · exact point_116
+  · exact point_117
+  · exact point_118
+  · exact point_119
+  · exact point_120
+  · exact point_121
+  · exact point_122
+  · exact point_123
+  · exact point_124
+  · exact point_125
+  · exact point_126
+  · exact point_127
+  · exact point_128
+  · exact point_129
+  · exact point_130
+  · exact point_131
+  · exact point_132
+  · exact point_133
+  · exact point_134
+  · exact point_135
+  · exact point_136
+  · exact point_137
+  · exact point_138
+  · exact point_139
+  · exact point_140
+  · exact point_141
+  · exact point_142
+  · exact point_143
+  · exact point_144
+  · exact point_145
+  · exact point_146
+  · exact point_147
+  · exact point_148
+  · exact point_149
+  · exact point_150
+  · exact point_151
+  · exact point_152
+  · exact point_153
+  · exact point_154
+  · exact point_155
+  · exact point_156
+  · exact point_157
+  · exact point_158
+  · exact point_159
+  · exact point_160
+  · exact point_161
+  · exact point_162
+  · exact point_163
+  · exact point_164
+  · exact point_165
+  · exact point_166
+  · exact point_167
+  · exact point_168
+  · exact point_169
+  · exact point_170
+  · exact point_171
+  · exact point_172
+  · exact point_173
+  · exact point_174
+  · exact point_175
+  · exact point_176
+  · exact point_177
+  · exact point_178
+  · exact point_179
+  · exact point_180
+  · exact point_181
+  · exact point_182
+  · exact point_183
+  · exact point_184
+  · exact point_185
+  · exact point_186
+  · exact point_187
+  · exact point_188
+  · exact point_189
+  · exact point_190
+  · exact point_191
+  · exact point_192
+  · exact point_193
+  · exact point_194
+  · exact point_195
+  · exact point_196
+  · exact point_197
+  · exact point_198
+  · exact point_199
+  · exact point_200
+  · exact point_201
+  · exact point_202
+  · exact point_203
+  · exact point_204
+  · exact point_205
+  · exact point_206
+  · exact point_207
+  · exact point_208
+  · exact point_209
+  · exact point_210
+  · exact point_211
+  · exact point_212
+  · exact point_213
+  · exact point_214
+  · exact point_215
+  · exact point_216
+  · exact point_217
+  · exact point_218
+  · exact point_219
+  · exact point_220
+  · exact point_221
+  · exact point_222
+  · exact point_223
+  · exact point_224
+  · exact point_225
+  · exact point_226
+  · exact point_227
+  · exact point_228
+  · exact point_229
+  · exact point_230
+  · exact point_231
+  · exact point_232
+  · exact point_233
+  · exact point_234
+  · exact point_235
+  · exact point_236
+  · exact point_237
+  · exact point_238
+  · exact point_239
+  · exact point_240
+  · exact point_241
+  · exact point_242
+  · exact point_243
+  · exact point_244
+  · exact point_245
+  · exact point_246
+  · exact point_247
+  · exact point_248
+  · exact point_249
+  · exact point_250
+  · exact point_251
+  · exact point_252
+  · exact point_253
+  · exact point_254
+  · exact point_255
+  · exact point_256
+  · exact point_257
+  · exact point_258
+  · exact point_259
+  · exact point_260
+  · exact point_261
+  · exact point_262
+  · exact point_263
+  · exact point_264
+  · exact point_265
+  · exact point_266
+  · exact point_267
+  · exact point_268
+  · exact point_269
+  · exact point_270
+  · exact point_271
+  · exact point_272
+  · exact point_273
+  · exact point_274
+  · exact point_275
+  · exact point_276
+  · exact point_277
+  · exact point_278
+  · exact point_279
+  · exact point_280
+  · exact point_281
+  · exact point_282
+  · exact point_283
+  · exact point_284
+  · exact point_285
+  · exact point_286
+  · exact point_287
+  · exact point_288
+  · exact point_289
+  · exact point_290
+  · exact point_291
+  · exact point_292
+  · exact point_293
+  · exact point_294
+  · exact point_295
+  · exact point_296
+  · exact point_297
+  · exact point_298
+  · exact point_299
+  · exact point_300
+  · exact point_301
+  · exact point_302
+  · exact point_303
+  · exact point_304
+  · exact point_305
+  · exact point_306
+  · exact point_307
+  · exact point_308
+  · exact point_309
+  · exact point_310
+  · exact point_311
+  · exact point_312
+  · exact point_313
+  · exact point_314
+  · exact point_315
+  · exact point_316
+  · exact point_317
+  · exact point_318
+  · exact point_319
+  · exact point_320
+  · exact point_321
+  · exact point_322
+  · exact point_323
+  · exact point_324
+  · exact point_325
+  · exact point_326
+  · exact point_327
+  · exact point_328
+  · exact point_329
+  · exact point_330
+  · exact point_331
+  · exact point_332
+  · exact point_333
+  · exact point_334
+  · exact point_335
+  · exact point_336
+  · exact point_337
+  · exact point_338
+  · exact point_339
+  · exact point_340
+  · exact point_341
+  · exact point_342
+  · exact point_343
+  · exact point_344
+  · exact point_345
+  · exact point_346
+  · exact point_347
+  · exact point_348
+  · exact point_349
+  · exact point_350
+  · exact point_351
+  · exact point_352
+  · exact point_353
+  · exact point_354
+  · exact point_355
+  · exact point_356
+  · exact point_357
+  · exact point_358
+  · exact point_359
+  · exact point_360
+  · exact point_361
+  · exact point_362
+  · exact point_363
+  · exact point_364
+  · exact point_365
+  · exact point_366
+  · exact point_367
+  · exact point_368
+  · exact point_369
+  · exact point_370
+  · exact point_371
+  · exact point_372
+  · exact point_373
+  · exact point_374
+  · exact point_375
+  · exact point_376
+  · exact point_377
+  · exact point_378
+  · exact point_379
+  · exact point_380
+  · exact point_381
+  · exact point_382
+  · exact point_383
+  · exact point_384
+  · exact point_385
+  · exact point_386
+  · exact point_387
+  · exact point_388
+  · exact point_389
+  · exact point_390
+  · exact point_391
+  · exact point_392
+  · exact point_393
+  · exact point_394
+  · exact point_395
+  · exact point_396
+  · exact point_397
+  · exact point_398
+  · exact point_399
+  · exact point_400
+  · exact point_401
+  · exact point_402
+  · exact point_403
+  · exact point_404
+  · exact point_405
+  · exact point_406
+  · exact point_407
+  · exact point_408
+  · exact point_409
+  · exact point_410
+  · exact point_411
+  · exact point_412
+  · exact point_413
+  · exact point_414
+  · exact point_415
+  · exact point_416
+  · exact point_417
+  · exact point_418
+  · exact point_419
+  · exact point_420
+  · exact point_421
+  · exact point_422
+  · exact point_423
+  · exact point_424
+  · exact point_425
+  · exact point_426
+  · exact point_427
+  · exact point_428
+  · exact point_429
+  · exact point_430
+  · exact point_431
+  · exact point_432
+  · exact point_433
+  · exact point_434
+  · exact point_435
+  · exact point_436
+  · exact point_437
+  · exact point_438
+  · exact point_439
+  · exact point_440
+  · exact point_441
+  · exact point_442
+  · exact point_443
+  · exact point_444
+  · exact point_445
+  · exact point_446
+  · exact point_447
+  · exact point_448
+  · exact point_449
+  · exact point_450
+  · exact point_451
+  · exact point_452
+  · exact point_453
+  · exact point_454
+  · exact point_455
+  · exact point_456
+  · exact point_457
+  · exact point_458
+  · exact point_459
+  · exact point_460
+  · exact point_461
+  · exact point_462
+  · exact point_463
+  · exact point_464
+  · exact point_465
+  · exact point_466
+  · exact point_467
+  · exact point_468
+  · exact point_469
+  · exact point_470
+  · exact point_471
+  · exact point_472
+  · exact point_473
+  · exact point_474
+  · exact point_475
+  · exact point_476
+  · exact point_477
+  · exact point_478
+  · exact point_479
+  · exact point_480
+  · exact point_481
+  · exact point_482
+  · exact point_483
+  · exact point_484
+  · exact point_485
+  · exact point_486
+  · exact point_487
+  · exact point_488
+  · exact point_489
+  · exact point_490
+  · exact point_491
+  · exact point_492
+  · exact point_493
+  · exact point_494
+  · exact point_495
+  · exact point_496
+  · exact point_497
+  · exact point_498
+  · exact point_499
+  · exact point_500
+  · exact point_501
+  · exact point_502
+  · exact point_503
+  · exact point_504
+  · exact point_505
+  · exact point_506
+  · exact point_507
+  · exact point_508
+  · exact point_509
+  · exact point_510
+  · exact point_511
+  · exact point_512
+  · exact point_513
+  · exact point_514
+  · exact point_515
+  · exact point_516
+  · exact point_517
+  · exact point_518
+  · exact point_519
+  · exact point_520
+  · exact point_521
+  · exact point_522
+  · exact point_523
+  · exact point_524
+  · exact point_525
+  · exact point_526
+  · exact point_527
+  · exact point_528
+  · exact point_529
+  · exact point_530
+  · exact point_531
+  · exact point_532
+  · exact point_533
+  · exact point_534
+  · exact point_535
+  · exact point_536
+  · exact point_537
+  · exact point_538
+  · exact point_539
+  · exact point_540
+  · exact point_541
+  · exact point_542
+  · exact point_543
+  · exact point_544
+  · exact point_545
+  · exact point_546
+  · exact point_547
+  · exact point_548
+  · exact point_549
+  · exact point_550
+  · exact point_551
+  · exact point_552
+  · exact point_553
+  · exact point_554
+  · exact point_555
+  · exact point_556
+  · exact point_557
+  · exact point_558
+  · exact point_559
+  · exact point_560
+  · exact point_561
+  · exact point_562
+  · exact point_563
+  · exact point_564
+  · exact point_565
+  · exact point_566
+  · exact point_567
+  · exact point_568
+  · exact point_569
+  · exact point_570
+  · exact point_571
+  · exact point_572
+  · exact point_573
+  · exact point_574
+  · exact point_575
+  · exact point_576
+  · exact point_577
+  · exact point_578
+  · exact point_579
+  · exact point_580
+  · exact point_581
+  · exact point_582
+  · exact point_583
+  · exact point_584
+  · exact point_585
+  · exact point_586
+  · exact point_587
+  · exact point_588
+  · exact point_589
+  · exact point_590
+  · exact point_591
+  · exact point_592
+  · exact point_593
+  · exact point_594
+  · exact point_595
+  · exact point_596
+  · exact point_597
+  · exact point_598
+  · exact point_599
+  · exact point_600
+
+end Strichartz.GaussianMoments.SchurTree

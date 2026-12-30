@@ -1,0 +1,341 @@
+module
+
+public import Strichartz.RadialEndpoint30Arc000
+import all Strichartz.RadialEndpoint30Arc000
+public import Strichartz.RadialEndpoint30Arc001
+import all Strichartz.RadialEndpoint30Arc001
+public import Strichartz.RadialEndpoint30Arc002
+import all Strichartz.RadialEndpoint30Arc002
+public import Strichartz.RadialEndpoint30Arc003
+import all Strichartz.RadialEndpoint30Arc003
+public import Strichartz.RadialEndpoint30Arc004
+import all Strichartz.RadialEndpoint30Arc004
+public import Strichartz.RadialEndpoint30Arc005
+import all Strichartz.RadialEndpoint30Arc005
+public import Strichartz.RadialEndpoint30Arc006
+import all Strichartz.RadialEndpoint30Arc006
+public import Strichartz.RadialEndpoint30Arc007
+import all Strichartz.RadialEndpoint30Arc007
+public import Strichartz.RadialEndpoint30Arc008
+import all Strichartz.RadialEndpoint30Arc008
+public import Strichartz.RadialEndpoint30Arc009
+import all Strichartz.RadialEndpoint30Arc009
+public import Strichartz.RadialEndpoint30Arc010
+import all Strichartz.RadialEndpoint30Arc010
+public import Strichartz.RadialEndpoint30Arc011
+import all Strichartz.RadialEndpoint30Arc011
+public import Strichartz.RadialEndpoint30Arc012
+import all Strichartz.RadialEndpoint30Arc012
+public import Strichartz.RadialEndpoint30Arc013
+import all Strichartz.RadialEndpoint30Arc013
+public import Strichartz.RadialEndpoint30Arc014
+import all Strichartz.RadialEndpoint30Arc014
+public import Strichartz.RadialEndpoint30Arc015
+import all Strichartz.RadialEndpoint30Arc015
+public import Strichartz.RadialEndpoint30Arc016
+import all Strichartz.RadialEndpoint30Arc016
+public import Strichartz.RadialEndpoint30Arc017
+import all Strichartz.RadialEndpoint30Arc017
+public import Strichartz.RadialEndpoint30Arc018
+import all Strichartz.RadialEndpoint30Arc018
+public import Strichartz.RadialEndpoint30Arc019
+import all Strichartz.RadialEndpoint30Arc019
+public import Strichartz.RadialEndpoint30Arc020
+import all Strichartz.RadialEndpoint30Arc020
+public import Strichartz.RadialEndpoint30Arc021
+import all Strichartz.RadialEndpoint30Arc021
+public import Strichartz.RadialEndpoint30Arc022
+import all Strichartz.RadialEndpoint30Arc022
+public import Strichartz.RadialEndpoint30Arc023
+import all Strichartz.RadialEndpoint30Arc023
+public import Strichartz.RadialEndpoint30Arc024
+import all Strichartz.RadialEndpoint30Arc024
+public import Strichartz.RadialEndpoint30Arc025
+import all Strichartz.RadialEndpoint30Arc025
+public import Strichartz.RadialEndpoint30Arc026
+import all Strichartz.RadialEndpoint30Arc026
+public import Strichartz.RadialEndpoint30Arc027
+import all Strichartz.RadialEndpoint30Arc027
+public import Strichartz.RadialEndpoint30Arc028
+import all Strichartz.RadialEndpoint30Arc028
+public import Strichartz.RadialEndpoint30Arc029
+import all Strichartz.RadialEndpoint30Arc029
+public import Strichartz.RadialEndpoint30Arc030
+import all Strichartz.RadialEndpoint30Arc030
+public import Strichartz.RadialEndpoint30Arc031
+import all Strichartz.RadialEndpoint30Arc031
+public import Strichartz.RadialEndpoint30Arc032
+import all Strichartz.RadialEndpoint30Arc032
+public import Strichartz.RadialEndpoint30Arc033
+import all Strichartz.RadialEndpoint30Arc033
+public import Strichartz.RadialEndpoint30Arc034
+import all Strichartz.RadialEndpoint30Arc034
+public import Strichartz.RadialEndpoint30Arc035
+import all Strichartz.RadialEndpoint30Arc035
+public import Strichartz.RadialEndpoint30Arc036
+import all Strichartz.RadialEndpoint30Arc036
+public import Strichartz.RadialEndpoint30Arc037
+import all Strichartz.RadialEndpoint30Arc037
+public import Strichartz.RadialEndpoint30Arc038
+import all Strichartz.RadialEndpoint30Arc038
+public import Strichartz.RadialEndpoint30Arc039
+import all Strichartz.RadialEndpoint30Arc039
+public import Strichartz.RadialEndpoint30Arc040
+import all Strichartz.RadialEndpoint30Arc040
+public import Strichartz.RadialEndpoint30Arc041
+import all Strichartz.RadialEndpoint30Arc041
+public import Strichartz.RadialEndpoint30Arc042
+import all Strichartz.RadialEndpoint30Arc042
+public import Strichartz.RadialEndpoint30Arc043
+import all Strichartz.RadialEndpoint30Arc043
+public import Strichartz.RadialEndpoint30Arc044
+import all Strichartz.RadialEndpoint30Arc044
+public import Strichartz.RadialEndpoint30Arc045
+import all Strichartz.RadialEndpoint30Arc045
+public import Strichartz.RadialEndpoint30Arc046
+import all Strichartz.RadialEndpoint30Arc046
+public import Strichartz.RadialEndpoint30Arc047
+import all Strichartz.RadialEndpoint30Arc047
+public import Strichartz.RadialEndpoint30Arc048
+import all Strichartz.RadialEndpoint30Arc048
+public import Strichartz.RadialEndpoint30Arc049
+import all Strichartz.RadialEndpoint30Arc049
+public import Strichartz.RadialEndpoint30Arc050
+import all Strichartz.RadialEndpoint30Arc050
+public import Strichartz.RadialEndpoint30Arc051
+import all Strichartz.RadialEndpoint30Arc051
+public import Strichartz.RadialEndpoint30Arc052
+import all Strichartz.RadialEndpoint30Arc052
+public import Strichartz.RadialEndpoint30Arc053
+import all Strichartz.RadialEndpoint30Arc053
+public import Strichartz.RadialEndpoint30Arc054
+import all Strichartz.RadialEndpoint30Arc054
+public import Strichartz.RadialEndpoint30Arc055
+import all Strichartz.RadialEndpoint30Arc055
+public import Strichartz.RadialEndpoint30Arc056
+import all Strichartz.RadialEndpoint30Arc056
+public import Strichartz.RadialEndpoint30Arc057
+import all Strichartz.RadialEndpoint30Arc057
+public import Strichartz.RadialEndpoint30Arc058
+import all Strichartz.RadialEndpoint30Arc058
+public import Strichartz.RadialEndpoint30Arc059
+import all Strichartz.RadialEndpoint30Arc059
+public import Strichartz.RadialEndpoint30Arc060
+import all Strichartz.RadialEndpoint30Arc060
+public import Strichartz.RadialEndpoint30Arc061
+import all Strichartz.RadialEndpoint30Arc061
+public import Strichartz.RadialEndpoint30Arc062
+import all Strichartz.RadialEndpoint30Arc062
+public import Strichartz.RadialEndpoint30Arc063
+import all Strichartz.RadialEndpoint30Arc063
+public import Strichartz.RadialEndpoint30Arc064
+import all Strichartz.RadialEndpoint30Arc064
+public import Strichartz.RadialEndpoint30Arc065
+import all Strichartz.RadialEndpoint30Arc065
+public import Strichartz.RadialEndpoint30Arc066
+import all Strichartz.RadialEndpoint30Arc066
+public import Strichartz.RadialEndpoint30Arc067
+import all Strichartz.RadialEndpoint30Arc067
+public import Strichartz.RadialEndpoint30Arc068
+import all Strichartz.RadialEndpoint30Arc068
+public import Strichartz.RadialEndpoint30Arc069
+import all Strichartz.RadialEndpoint30Arc069
+public import Strichartz.RadialEndpoint30Arc070
+import all Strichartz.RadialEndpoint30Arc070
+public import Strichartz.RadialEndpoint30Arc071
+import all Strichartz.RadialEndpoint30Arc071
+public import Strichartz.RadialEndpoint30Arc072
+import all Strichartz.RadialEndpoint30Arc072
+public import Strichartz.RadialEndpoint30Arc073
+import all Strichartz.RadialEndpoint30Arc073
+public import Strichartz.RadialEndpoint30Arc074
+import all Strichartz.RadialEndpoint30Arc074
+public import Strichartz.RadialEndpoint30Arc075
+import all Strichartz.RadialEndpoint30Arc075
+public import Strichartz.RadialEndpoint30Arc076
+import all Strichartz.RadialEndpoint30Arc076
+public import Strichartz.RadialEndpoint30Arc077
+import all Strichartz.RadialEndpoint30Arc077
+public import Strichartz.RadialEndpoint30Arc078
+import all Strichartz.RadialEndpoint30Arc078
+public import Strichartz.RadialEndpoint30Arc079
+import all Strichartz.RadialEndpoint30Arc079
+public import Strichartz.RadialEndpoint30Arc080
+import all Strichartz.RadialEndpoint30Arc080
+public import Strichartz.RadialEndpoint30Arc081
+import all Strichartz.RadialEndpoint30Arc081
+public import Strichartz.RadialEndpoint30Arc082
+import all Strichartz.RadialEndpoint30Arc082
+public import Strichartz.RadialEndpoint30Arc083
+import all Strichartz.RadialEndpoint30Arc083
+public import Strichartz.RadialEndpoint30Arc084
+import all Strichartz.RadialEndpoint30Arc084
+public import Strichartz.RadialEndpoint30Arc085
+import all Strichartz.RadialEndpoint30Arc085
+public import Strichartz.RadialEndpoint30Arc086
+import all Strichartz.RadialEndpoint30Arc086
+public import Strichartz.RadialEndpoint30Arc087
+import all Strichartz.RadialEndpoint30Arc087
+public import Strichartz.RadialEndpoint30Arc088
+import all Strichartz.RadialEndpoint30Arc088
+public import Strichartz.RadialEndpoint30Arc089
+import all Strichartz.RadialEndpoint30Arc089
+public import Strichartz.RadialEndpoint30Arc090
+import all Strichartz.RadialEndpoint30Arc090
+public import Strichartz.RadialEndpoint30Arc091
+import all Strichartz.RadialEndpoint30Arc091
+public import Strichartz.RadialEndpoint30Arc092
+import all Strichartz.RadialEndpoint30Arc092
+public import Strichartz.RadialEndpoint30Arc093
+import all Strichartz.RadialEndpoint30Arc093
+public import Strichartz.RadialEndpoint30Arc094
+import all Strichartz.RadialEndpoint30Arc094
+public import Strichartz.RadialEndpoint30Arc095
+import all Strichartz.RadialEndpoint30Arc095
+public import Strichartz.RadialEndpoint30Arc096
+import all Strichartz.RadialEndpoint30Arc096
+public import Strichartz.RadialEndpoint30Arc097
+import all Strichartz.RadialEndpoint30Arc097
+public import Strichartz.RadialEndpoint30Arc098
+import all Strichartz.RadialEndpoint30Arc098
+public import Strichartz.RadialEndpoint30Arc099
+import all Strichartz.RadialEndpoint30Arc099
+public import Strichartz.RadialEndpoint30Arc100
+import all Strichartz.RadialEndpoint30Arc100
+public import Strichartz.RadialEndpoint30Arc101
+import all Strichartz.RadialEndpoint30Arc101
+public import Strichartz.RadialEndpoint30Arc102
+import all Strichartz.RadialEndpoint30Arc102
+public import Strichartz.RadialEndpoint30Arc103
+import all Strichartz.RadialEndpoint30Arc103
+public import Strichartz.RadialEndpoint30Arc104
+import all Strichartz.RadialEndpoint30Arc104
+public import Strichartz.RadialEndpoint30Arc105
+import all Strichartz.RadialEndpoint30Arc105
+public import Strichartz.RadialEndpoint30Arc106
+import all Strichartz.RadialEndpoint30Arc106
+public import Strichartz.RadialEndpoint30Arc107
+import all Strichartz.RadialEndpoint30Arc107
+
+import all Init.Data.Nat.Fold
+import all Init.Data.Rat.Basic
+
+set_option backward.isDefEq.respectTransparency false
+
+@[expose] public section
+
+namespace Strichartz.Free.Stability.SixProbe.RadialEndpoint30
+def arcs : List ArcCertificate := [arc000,arc001,arc002,arc003,arc004,arc005,arc006,arc007,arc008,arc009,arc010,arc011,arc012,arc013,arc014,arc015,arc016,arc017,arc018,arc019,arc020,arc021,arc022,arc023,arc024,arc025,arc026,arc027,arc028,arc029,arc030,arc031,arc032,arc033,arc034,arc035,arc036,arc037,arc038,arc039,arc040,arc041,arc042,arc043,arc044,arc045,arc046,arc047,arc048,arc049,arc050,arc051,arc052,arc053,arc054,arc055,arc056,arc057,arc058,arc059,arc060,arc061,arc062,arc063,arc064,arc065,arc066,arc067,arc068,arc069,arc070,arc071,arc072,arc073,arc074,arc075,arc076,arc077,arc078,arc079,arc080,arc081,arc082,arc083,arc084,arc085,arc086,arc087,arc088,arc089,arc090,arc091,arc092,arc093,arc094,arc095,arc096,arc097,arc098,arc099,arc100,arc101,arc102,arc103,arc104,arc105,arc106,arc107]
+theorem arcs_valid : ∀ a∈arcs,a.Valid := by
+  intro a ha
+  simp only [arcs,List.mem_cons,List.mem_singleton,List.not_mem_nil,or_false] at ha
+  rcases ha with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact arc000_valid
+  · exact arc001_valid
+  · exact arc002_valid
+  · exact arc003_valid
+  · exact arc004_valid
+  · exact arc005_valid
+  · exact arc006_valid
+  · exact arc007_valid
+  · exact arc008_valid
+  · exact arc009_valid
+  · exact arc010_valid
+  · exact arc011_valid
+  · exact arc012_valid
+  · exact arc013_valid
+  · exact arc014_valid
+  · exact arc015_valid
+  · exact arc016_valid
+  · exact arc017_valid
+  · exact arc018_valid
+  · exact arc019_valid
+  · exact arc020_valid
+  · exact arc021_valid
+  · exact arc022_valid
+  · exact arc023_valid
+  · exact arc024_valid
+  · exact arc025_valid
+  · exact arc026_valid
+  · exact arc027_valid
+  · exact arc028_valid
+  · exact arc029_valid
+  · exact arc030_valid
+  · exact arc031_valid
+  · exact arc032_valid
+  · exact arc033_valid
+  · exact arc034_valid
+  · exact arc035_valid
+  · exact arc036_valid
+  · exact arc037_valid
+  · exact arc038_valid
+  · exact arc039_valid
+  · exact arc040_valid
+  · exact arc041_valid
+  · exact arc042_valid
+  · exact arc043_valid
+  · exact arc044_valid
+  · exact arc045_valid
+  · exact arc046_valid
+  · exact arc047_valid
+  · exact arc048_valid
+  · exact arc049_valid
+  · exact arc050_valid
+  · exact arc051_valid
+  · exact arc052_valid
+  · exact arc053_valid
+  · exact arc054_valid
+  · exact arc055_valid
+  · exact arc056_valid
+  · exact arc057_valid
+  · exact arc058_valid
+  · exact arc059_valid
+  · exact arc060_valid
+  · exact arc061_valid
+  · exact arc062_valid
+  · exact arc063_valid
+  · exact arc064_valid
+  · exact arc065_valid
+  · exact arc066_valid
+  · exact arc067_valid
+  · exact arc068_valid
+  · exact arc069_valid
+  · exact arc070_valid
+  · exact arc071_valid
+  · exact arc072_valid
+  · exact arc073_valid
+  · exact arc074_valid
+  · exact arc075_valid
+  · exact arc076_valid
+  · exact arc077_valid
+  · exact arc078_valid
+  · exact arc079_valid
+  · exact arc080_valid
+  · exact arc081_valid
+  · exact arc082_valid
+  · exact arc083_valid
+  · exact arc084_valid
+  · exact arc085_valid
+  · exact arc086_valid
+  · exact arc087_valid
+  · exact arc088_valid
+  · exact arc089_valid
+  · exact arc090_valid
+  · exact arc091_valid
+  · exact arc092_valid
+  · exact arc093_valid
+  · exact arc094_valid
+  · exact arc095_valid
+  · exact arc096_valid
+  · exact arc097_valid
+  · exact arc098_valid
+  · exact arc099_valid
+  · exact arc100_valid
+  · exact arc101_valid
+  · exact arc102_valid
+  · exact arc103_valid
+  · exact arc104_valid
+  · exact arc105_valid
+  · exact arc106_valid
+  · exact arc107_valid
+end Strichartz.Free.Stability.SixProbe.RadialEndpoint30
